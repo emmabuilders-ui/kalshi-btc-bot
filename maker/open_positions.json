@@ -1,16 +1,1 @@
-[
- {
-  "time_utc": "2026-11-28 20:49:00",
-  "ticker": "KXBTC-26NOV2816-B59250",
-  "side": "YES",
-  "mins_left": 11,
-  "contracts": 20,
-  "avg_price": 0.74,
-  "fee": 0.07,
-  "cost": 14.87,
-  "ask_at_post": 0.75,
-  "taker_avg": 0.75,
-  "taker_fee_saved": 0.2,
-  "close_ts": 1795899600
- }
-]
+[]
