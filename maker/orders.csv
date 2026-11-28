@@ -159,3 +159,6 @@ time_utc,event,ticker,bid,improved,queue_ahead,filled,contracts,mins_left,ask_at
 2026-11-28 12:54:00,done,KXBTC-26NOV2808-B59150,0.71,0,0.0,14,20,7,0.72,0.7295,cancel: trend-in conditions failed
 2026-11-28 18:51:00,post,KXBTC-26NOV2814-B59450,0.71,1,0.0,0,20,9,0.72,0.72,
 2026-11-28 18:52:00,done,KXBTC-26NOV2814-B59450,0.71,1,0.0,0,20,9,0.72,0.72,cancel: trend-in conditions failed
+2026-11-28 20:49:00,post,KXBTC-26NOV2816-B59250,0.74,0,2.0,0,20,11,0.75,0.75,
+2026-11-28 20:49:03,fill,KXBTC-26NOV2816-B59250,0.74,0,0.0,20,20,11,0.75,0.75,
+2026-11-28 20:49:03,done,KXBTC-26NOV2816-B59250,0.74,0,0.0,20,20,11,0.75,0.75,fully filled
