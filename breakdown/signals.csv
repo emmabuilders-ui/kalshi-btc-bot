@@ -3612,3 +3612,7 @@ time_utc,ticker,side,level,level_price,secs_left,price,strike,stack,model,proxy_
 2026-11-29 07:30:40,KXBTC15M-26NOV290245-45,YES,hard_top,59561.03,860,59586.09,59522.39,up,0.8675,-1.05,,,,skip: outside 60-150 s window
 2026-11-29 07:34:25,KXBTC15M-26NOV290245-45,NO,hard,59507.09,635,59495.53,59522.39,mixed,0.6849,-2.08,,,,skip: outside 60-150 s window
 2026-11-29 07:49:25,KXBTC15M-26NOV290300-00,NO,hard,59408.57,635,59402.74,59477.58,mixed,0.9327,-4.55,,,,skip: outside 60-150 s window
+2026-11-29 08:00:40,KXBTC15M-26NOV290315-15,NO,hard,59291.59,860,59286.52,59321.37,mixed,0.6819,-5.84,,,,skip: outside 60-150 s window
+2026-11-29 08:21:10,KXBTC15M-26NOV290330-30,NO,hard,59234.65,530,59230.45,59270.75,mixed,0.8156,-6.38,,,,skip: outside 60-150 s window
+2026-11-29 08:35:15,KXBTC15M-26NOV290345-45,NO,hard,58764.63,585,58750.34,58812.69,down,0.6002,-5.93,,,,skip: outside 60-150 s window
+2026-11-29 08:46:25,KXBTC15M-26NOV290400-00,YES,hard_top,58756.09,815,58768.47,58738.71,mixed,0.5747,-4.79,,,,skip: outside 60-150 s window
