@@ -1,9 +1,9 @@
 {
- "updated_utc": "2026-11-29T13:00:46+00:00",
+ "updated_utc": "2026-11-29T14:00:56+00:00",
  "settled_trades": 253,
  "wins": 214,
  "pnl_dollars": 19.92,
- "proxy_bias": -2.13,
+ "proxy_bias": -1.05,
  "session": null,
  "max_mem_mb": 114,
  "note": ""
