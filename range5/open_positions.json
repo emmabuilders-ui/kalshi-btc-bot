@@ -1,16 +1,16 @@
 [
  {
-  "time_utc": "2026-11-29 07:33:00",
-  "account": 4,
-  "ticker": "KXBTC-26NOV2903-B59350",
+  "time_utc": "2026-11-29 08:41:00",
+  "account": 2,
+  "ticker": "KXBTC-26NOV2904-B58750",
   "side": "NO",
-  "mins_left": 27,
-  "contracts": 3,
-  "wanted": 4,
-  "avg_price": 0.94,
-  "fee": 0.02,
-  "cost": 2.84,
-  "model": 0.9621,
-  "close_ts": 1795939200
+  "mins_left": 19,
+  "contracts": 13,
+  "wanted": 13,
+  "avg_price": 0.74,
+  "fee": 0.18,
+  "cost": 9.8,
+  "model": 0.8526,
+  "close_ts": 1795942800
  }
 ]
