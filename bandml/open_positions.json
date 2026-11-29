@@ -1,15 +1,15 @@
 [
  {
-  "time_utc": "2026-11-29 00:49:00",
-  "ticker": "KXBTC-26NOV2820-B59150",
+  "time_utc": "2026-11-29 01:50:00",
+  "ticker": "KXBTC-26NOV2821-B59250",
   "side": "YES",
-  "mins_left": 11,
+  "mins_left": 10,
   "contracts": 10,
-  "avg_price": 0.73,
-  "fee": 0.14,
-  "cost": 7.44,
-  "model": 0.8236,
-  "gap_pts": 7.98,
-  "close_ts": 1795914000
+  "avg_price": 0.54,
+  "fee": 0.18,
+  "cost": 5.58,
+  "model": 0.6234,
+  "gap_pts": 6.6,
+  "close_ts": 1795917600
  }
 ]
