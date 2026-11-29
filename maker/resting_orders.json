@@ -1,4 +1,15 @@
 {
  "orders": [],
- "missed": []
+ "missed": [
+  {
+   "ticker": "KXBTC-26NOV2820-B59150",
+   "close_ts": 1795914000,
+   "time_utc": "2026-11-29 00:49:00",
+   "bid": 0.7,
+   "ask_at_post": 0.73,
+   "taker_avg": 0.73,
+   "taker_n": 20,
+   "mins_left": 11
+  }
+ ]
 }
