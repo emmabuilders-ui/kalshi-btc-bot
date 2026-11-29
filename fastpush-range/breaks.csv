@@ -9184,3 +9184,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-11-29 17:51:01,KXBTC15M-26NOV291300-00,YES,prev15_high,59930.93,538,59938.47,0.6,15.9,skip: outside 60-150 s window
 2026-11-29 17:55:45,KXBTC15M-26NOV291300-00,YES,round1000_high,60000.0,254,60009.51,1.53,0.9,skip: outside 60-150 s window
 2026-11-29 17:55:45,KXBTC15M-26NOV291300-00,YES,round500_high,60000.0,254,60009.51,1.53,0.9,skip: outside 60-150 s window
+2026-11-29 18:02:46,KXBTC15M-26NOV291315-15,NO,hard_low,59957.32,733,59949.16,1.08,0.7,skip: not the last 15 minutes of the hour
+2026-11-29 18:11:31,KXBTC15M-26NOV291315-15,YES,prev15_high,60011.01,208,60023.62,1.4,4.1,skip: not the last 15 minutes of the hour
+2026-11-29 18:12:38,KXBTC15M-26NOV291315-15,YES,pivot_R1S1_high,60047.72,141,60053.46,1.7,9.4,skip: not the last 15 minutes of the hour
+2026-11-29 18:12:57,KXBTC15M-26NOV291315-15,YES,hard_high,60051.27,122,60056.61,0.37,1.9,skip: not the last 15 minutes of the hour
+2026-11-29 18:14:35,KXBTC15M-26NOV291315-15,YES,prev60_high,60141.8,24,60148.36,2.27,20.0,skip: not the last 15 minutes of the hour
+2026-11-29 18:14:35,KXBTC15M-26NOV291315-15,YES,prev4h_high,60141.8,24,60148.36,2.27,20.0,skip: not the last 15 minutes of the hour
+2026-11-29 18:14:35,KXBTC15M-26NOV291315-15,YES,today_high,60141.8,24,60148.36,2.27,20.0,skip: not the last 15 minutes of the hour
+2026-11-29 18:15:34,KXBTC15M-26NOV291330-30,YES,prevday_high,60199.66,865,60228.59,7.6,1.6,skip: not the last 15 minutes of the hour
+2026-11-29 18:16:49,KXBTC15M-26NOV291330-30,YES,round500_high,60500.0,790,60529.16,14.42,1.4,skip: not the last 15 minutes of the hour
+2026-11-29 18:28:47,KXBTC15M-26NOV291330-30,YES,pivot_R2S2_high,60775.7,72,60810.43,18.14,6.3,skip: not the last 15 minutes of the hour
+2026-11-29 18:36:08,KXBTC15M-26NOV291345-45,NO,round500_low,60500.0,531,60494.65,0.61,13.7,skip: not the last 15 minutes of the hour
+2026-11-29 18:47:10,KXBTC15M-26NOV291400-00,YES,hard_high,60583.88,769,60609.12,0.92,5.1,skip: outside 60-150 s window
