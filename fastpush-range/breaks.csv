@@ -9788,3 +9788,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-01 05:48:00,KXBTC15M-26DEC010100-00,NO,hard_low,60494.1,719,60483.87,0.53,1.3,skip: outside 60-150 s window
 2026-12-01 05:55:18,KXBTC15M-26DEC010100-00,NO,prev15_low,60371.74,281,60365.12,2.04,12.3,skip: outside 60-150 s window
 2026-12-01 05:56:57,KXBTC15M-26DEC010100-00,NO,prev60_low,60346.56,182,60337.29,1.94,1.8,skip: outside 60-150 s window
+2026-12-01 06:07:50,KXBTC15M-26DEC010115-15,NO,prev15_low,60337.29,429,60332.09,1.06,8.0,skip: not the last 15 minutes of the hour
+2026-12-01 06:07:50,KXBTC15M-26DEC010115-15,NO,prev60_low,60337.29,429,60332.09,1.06,8.0,skip: not the last 15 minutes of the hour
+2026-12-01 06:08:45,KXBTC15M-26DEC010115-15,NO,hard_low,60335.82,374,60327.73,0.44,1.0,skip: not the last 15 minutes of the hour
+2026-12-01 06:16:54,KXBTC15M-26DEC010130-30,YES,hard_high,60335.82,785,60345.68,2.67,3.8,skip: not the last 15 minutes of the hour
+2026-12-01 06:24:36,KXBTC15M-26DEC010130-30,NO,hard_low,60243.27,323,60235.27,1.38,1.0,skip: not the last 15 minutes of the hour
+2026-12-01 06:30:48,KXBTC15M-26DEC010145-45,YES,hard_high,60286.91,851,60296.27,0.73,8.2,skip: not the last 15 minutes of the hour
+2026-12-01 06:32:37,KXBTC15M-26DEC010145-45,YES,prev15_high,60365.7,742,60370.95,1.87,0.7,skip: not the last 15 minutes of the hour
+2026-12-01 06:38:54,KXBTC15M-26DEC010145-45,NO,hard_low,60241.28,365,60225.95,1.34,13.9,skip: not the last 15 minutes of the hour
+2026-12-01 06:38:54,KXBTC15M-26DEC010145-45,NO,prev15_low,60233.33,365,60225.95,1.34,13.9,skip: not the last 15 minutes of the hour
+2026-12-01 06:38:54,KXBTC15M-26DEC010145-45,NO,prev60_low,60233.33,365,60225.95,1.34,13.9,skip: not the last 15 minutes of the hour
+2026-12-01 06:46:54,KXBTC15M-26DEC010200-00,YES,hard_high,60286.91,785,60292.4,1.68,0.9,skip: outside 60-150 s window
+2026-12-01 06:47:51,KXBTC15M-26DEC010200-00,YES,prev15_high,60378.11,728,60390.41,5.63,4.6,skip: outside 60-150 s window
+2026-12-01 06:58:48,KXBTC15M-26DEC010200-00,YES,round500_high,60500.0,71,60513.97,1.1,1.0,skip: push 1.10 < 2.0
