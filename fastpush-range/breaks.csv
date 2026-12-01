@@ -10040,3 +10040,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-01 21:36:33,KXBTC15M-26DEC011645-45,NO,hard_low,60238.56,506,60224.11,2.22,12.5,skip: not the last 15 minutes of the hour
 2026-12-01 21:46:05,KXBTC15M-26DEC011700-00,YES,hard_high,60288.99,834,60294.98,0.97,0.8,skip: outside 60-150 s window
 2026-12-01 21:46:10,KXBTC15M-26DEC011700-00,YES,prev15_high,60303.63,829,60309.33,1.91,0.9,skip: outside 60-150 s window
+2026-12-01 22:00:53,KXBTC15M-26DEC011715-15,NO,hard_low,60288.99,846,60283.64,1.46,1.8,skip: not the last 15 minutes of the hour
+2026-12-01 22:03:58,KXBTC15M-26DEC011715-15,NO,prev15_low,60243.57,661,60238.22,0.33,1.0,skip: not the last 15 minutes of the hour
+2026-12-01 22:21:23,KXBTC15M-26DEC011730-30,NO,hard_low,60198.87,516,60176.55,3.32,11.8,skip: not the last 15 minutes of the hour
+2026-12-01 22:31:03,KXBTC15M-26DEC011745-45,NO,hard_low,60198.87,836,60193.64,0.52,9.5,skip: not the last 15 minutes of the hour
+2026-12-01 22:36:15,KXBTC15M-26DEC011745-45,NO,prev15_low,60161.38,524,60155.64,1.68,0.5,skip: not the last 15 minutes of the hour
+2026-12-01 22:36:52,KXBTC15M-26DEC011745-45,NO,prev60_low,60145.26,487,60138.69,0.59,10.1,skip: not the last 15 minutes of the hour
+2026-12-01 22:37:00,KXBTC15M-26DEC011745-45,NO,prev4h_low,60140.29,479,60105.19,2.88,2.1,skip: not the last 15 minutes of the hour
+2026-12-01 22:37:04,KXBTC15M-26DEC011745-45,NO,round1000_low,60000.0,475,59964.93,12.89,1.0,skip: not the last 15 minutes of the hour
+2026-12-01 22:37:04,KXBTC15M-26DEC011745-45,NO,round500_low,60000.0,475,59964.93,12.89,1.0,skip: not the last 15 minutes of the hour
+2026-12-01 22:46:14,KXBTC15M-26DEC011800-00,YES,hard_high,59641.16,825,59648.99,1.15,10.8,skip: outside 60-150 s window
+2026-12-01 23:00:11,KXBTC15M-26DEC011815-15,YES,prev15_high,59813.16,888,59830.92,1.32,32.3,skip: not the last 15 minutes of the hour
+2026-12-01 23:00:21,KXBTC15M-26DEC011815-15,YES,hard_high,59868.15,878,59873.43,3.06,22.3,skip: not the last 15 minutes of the hour
