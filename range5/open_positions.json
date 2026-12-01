@@ -1,16 +1,30 @@
 [
  {
-  "time_utc": "2026-12-01 07:35:00",
+  "time_utc": "2026-12-01 08:32:00",
   "account": 4,
-  "ticker": "KXBTC-26DEC0103-B60250",
+  "ticker": "KXBTC-26DEC0104-B60450",
   "side": "NO",
-  "mins_left": 25,
-  "contracts": 2,
+  "mins_left": 28,
+  "contracts": 4,
   "wanted": 4,
-  "avg_price": 0.95,
-  "fee": 0.01,
-  "cost": 1.91,
-  "model": 0.97,
-  "close_ts": 1796112000
+  "avg_price": 0.9,
+  "fee": 0.03,
+  "cost": 3.63,
+  "model": 0.9288,
+  "close_ts": 1796115600
+ },
+ {
+  "time_utc": "2026-12-01 08:36:00",
+  "account": 2,
+  "ticker": "KXBTC-26DEC0104-B60550",
+  "side": "NO",
+  "mins_left": 24,
+  "contracts": 13,
+  "wanted": 13,
+  "avg_price": 0.9,
+  "fee": 0.09,
+  "cost": 11.79,
+  "model": 0.9231,
+  "close_ts": 1796115600
  }
 ]
