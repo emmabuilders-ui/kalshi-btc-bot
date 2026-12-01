@@ -9986,3 +9986,17 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-01 17:59:10,KXBTC15M-26DEC011300-00,NO,prev15_low,60489.39,49,60481.77,0.57,2.4,skip: outside 60-150 s window
 2026-12-01 17:59:10,KXBTC15M-26DEC011300-00,NO,prev60_low,60489.39,49,60481.77,0.57,2.4,skip: outside 60-150 s window
 2026-12-01 18:00:03,KXBTC15M-26DEC011315-15,YES,hard_high,60477.22,896,60485.96,1.11,19.7,skip: not the last 15 minutes of the hour
+2026-12-01 18:00:55,KXBTC15M-26DEC011315-15,NO,prev15_low,60427.76,844,60422.0,2.1,6.2,skip: not the last 15 minutes of the hour
+2026-12-01 18:00:55,KXBTC15M-26DEC011315-15,NO,prev60_low,60427.76,844,60422.0,2.1,6.2,skip: not the last 15 minutes of the hour
+2026-12-01 18:01:02,KXBTC15M-26DEC011315-15,NO,hard_low,60419.62,837,60411.66,2.48,5.8,skip: not the last 15 minutes of the hour
+2026-12-01 18:17:08,KXBTC15M-26DEC011330-30,YES,hard_high,60380.04,771,60388.16,0.96,3.1,skip: not the last 15 minutes of the hour
+2026-12-01 18:30:28,KXBTC15M-26DEC011345-45,YES,hard_high,60478.02,871,60487.84,2.47,16.5,skip: not the last 15 minutes of the hour
+2026-12-01 18:32:45,KXBTC15M-26DEC011345-45,YES,prev15_high,60484.39,734,60492.19,2.68,5.1,skip: not the last 15 minutes of the hour
+2026-12-01 18:33:16,KXBTC15M-26DEC011345-45,YES,round500_high,60500.0,703,60505.63,1.34,5.0,skip: not the last 15 minutes of the hour
+2026-12-01 18:34:39,KXBTC15M-26DEC011345-45,YES,prevday_high,60562.8,620,60572.38,1.89,1.1,skip: not the last 15 minutes of the hour
+2026-12-01 18:43:34,KXBTC15M-26DEC011345-45,YES,prev60_high,60724.6,85,60751.95,4.79,1.5,skip: not the last 15 minutes of the hour
+2026-12-01 18:45:47,KXBTC15M-26DEC011400-00,YES,prev15_high,60763.15,852,60774.77,1.84,3.0,skip: outside 60-150 s window
+2026-12-01 18:45:47,KXBTC15M-26DEC011400-00,YES,prev60_high,60763.15,852,60774.77,1.84,3.0,skip: outside 60-150 s window
+2026-12-01 18:47:13,KXBTC15M-26DEC011400-00,YES,hard_high,60787.28,766,60802.83,1.25,2.8,skip: outside 60-150 s window
+2026-12-01 18:47:15,KXBTC15M-26DEC011400-00,YES,pivot_R1S1_high,60803.18,764,60828.31,2.75,0.8,skip: outside 60-150 s window
+2026-12-01 18:59:39,KXBTC15M-26DEC011400-00,NO,hard_low,60692.24,20,60687.0,1.22,8.0,skip: outside 60-150 s window
