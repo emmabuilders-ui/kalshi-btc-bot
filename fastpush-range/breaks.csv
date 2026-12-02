@@ -10350,3 +10350,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-02 18:17:20,KXBTC15M-26DEC021330-30,YES,hard_high,59445.77,759,59455.4,0.46,2.5,skip: not the last 15 minutes of the hour
 2026-12-02 18:19:07,KXBTC15M-26DEC021330-30,YES,prev15_high,59494.25,652,59502.31,0.38,0.8,skip: not the last 15 minutes of the hour
 2026-12-02 18:19:12,KXBTC15M-26DEC021330-30,YES,round500_high,59500.0,647,59507.53,0.6,0.9,skip: not the last 15 minutes of the hour
+2026-12-02 18:31:02,KXBTC15M-26DEC021345-45,NO,hard_low,59346.79,837,59341.03,2.38,7.2,skip: not the last 15 minutes of the hour
+2026-12-02 18:42:03,KXBTC15M-26DEC021345-45,YES,hard_high,59401.7,176,59417.68,2.06,2.8,skip: not the last 15 minutes of the hour
+2026-12-02 18:45:33,KXBTC15M-26DEC021400-00,NO,hard_low,59385.93,866,59375.05,1.55,3.1,skip: outside 60-150 s window
+2026-12-02 19:01:09,KXBTC15M-26DEC021415-15,YES,hard_high,59385.93,830,59414.49,5.53,12.3,skip: not the last 15 minutes of the hour
+2026-12-02 19:01:10,KXBTC15M-26DEC021415-15,YES,prev15_high,59418.85,829,59428.96,6.59,11.3,skip: not the last 15 minutes of the hour
+2026-12-02 19:06:57,KXBTC15M-26DEC021415-15,YES,round500_high,59500.0,482,59506.12,2.35,17.5,skip: not the last 15 minutes of the hour
+2026-12-02 19:09:45,KXBTC15M-26DEC021415-15,YES,prev60_high,59538.33,314,59553.73,1.92,3.4,skip: not the last 15 minutes of the hour
+2026-12-02 19:12:40,KXBTC15M-26DEC021415-15,YES,day_open_high,59626.07,139,59631.58,2.0,3.7,skip: not the last 15 minutes of the hour
+2026-12-02 19:16:09,KXBTC15M-26DEC021430-30,YES,prev15_high,59672.15,830,59677.27,1.66,4.4,skip: not the last 15 minutes of the hour
+2026-12-02 19:16:09,KXBTC15M-26DEC021430-30,YES,prev60_high,59672.15,830,59677.27,1.66,4.4,skip: not the last 15 minutes of the hour
+2026-12-02 19:16:13,KXBTC15M-26DEC021430-30,YES,hard_high,59677.68,826,59684.32,1.52,2.7,skip: not the last 15 minutes of the hour
+2026-12-02 19:19:44,KXBTC15M-26DEC021430-30,NO,day_open_low,59626.07,615,59619.26,0.69,12.1,skip: not the last 15 minutes of the hour
