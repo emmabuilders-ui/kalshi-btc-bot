@@ -10424,3 +10424,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-02 23:16:01,KXBTC15M-26DEC021830-30,YES,round500_high,59000.0,838,59010.58,2.52,0.6,skip: not the last 15 minutes of the hour
 2026-12-02 23:20:14,KXBTC15M-26DEC021830-30,NO,prev15_low,58932.84,585,58924.59,1.95,4.7,skip: not the last 15 minutes of the hour
 2026-12-02 23:20:14,KXBTC15M-26DEC021830-30,NO,prev60_low,58932.84,585,58924.59,1.95,4.7,skip: not the last 15 minutes of the hour
+2026-12-02 23:20:50,KXBTC15M-26DEC021830-30,NO,prev4h_low,58915.62,549,58885.63,2.15,2.8,skip: not the last 15 minutes of the hour
+2026-12-02 23:20:50,KXBTC15M-26DEC021830-30,NO,today_low,58915.62,549,58885.63,2.15,2.8,skip: not the last 15 minutes of the hour
+2026-12-02 23:22:14,KXBTC15M-26DEC021830-30,NO,pivot_R1S1_low,58749.06,465,58740.36,4.9,3.4,skip: not the last 15 minutes of the hour
+2026-12-02 23:30:32,KXBTC15M-26DEC021845-45,NO,hard_low,58924.23,867,58918.53,0.6,3.5,skip: not the last 15 minutes of the hour
+2026-12-02 23:46:18,KXBTC15M-26DEC021900-00,NO,hard_low,58924.23,821,58916.15,2.25,7.9,skip: outside 60-150 s window
+2026-12-03 00:01:24,KXBTC15M-26DEC021915-15,YES,hard_high,58924.23,815,58929.56,0.86,4.3,skip: not the last 15 minutes of the hour
+2026-12-03 00:03:22,KXBTC15M-26DEC021915-15,YES,prev15_high,58974.36,697,58980.68,1.12,2.2,skip: not the last 15 minutes of the hour
+2026-12-03 00:04:17,KXBTC15M-26DEC021915-15,YES,round1000_high,59000.0,642,59005.62,0.07,10.8,skip: not the last 15 minutes of the hour
+2026-12-03 00:04:17,KXBTC15M-26DEC021915-15,YES,round500_high,59000.0,642,59005.62,0.07,10.8,skip: not the last 15 minutes of the hour
+2026-12-03 00:15:40,KXBTC15M-26DEC021930-30,YES,round1000_high,59000.0,859,59006.15,0.63,0.5,skip: not the last 15 minutes of the hour
+2026-12-03 00:15:40,KXBTC15M-26DEC021930-30,YES,round500_high,59000.0,859,59006.15,0.63,0.5,skip: not the last 15 minutes of the hour
+2026-12-03 00:15:58,KXBTC15M-26DEC021930-30,YES,hard_high,59014.58,841,59019.65,0.4,3.1,skip: not the last 15 minutes of the hour
