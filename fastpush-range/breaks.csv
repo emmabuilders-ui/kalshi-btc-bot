@@ -11759,3 +11759,31 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-05 16:45:25,KXBTC15M-26DEC051200-00,YES,hard_high,42789.91,874,42795.61,0.63,8.4,skip: outside 60-150 s window
 2026-12-05 16:52:13,KXBTC15M-26DEC051200-00,YES,round1000_high,43000.0,466,43005.66,1.53,8.3,skip: outside 60-150 s window
 2026-12-05 16:52:13,KXBTC15M-26DEC051200-00,YES,round500_high,43000.0,466,43005.66,1.53,8.3,skip: outside 60-150 s window
+2026-12-05 16:57:36,KXBTC15M-26DEC051200-00,YES,prev15_high,43156.26,143,43193.87,5.28,5.9,skip: late by 6s
+2026-12-05 16:57:36,KXBTC15M-26DEC051200-00,YES,prev60_high,43156.26,143,43193.87,5.28,5.9,skip: YES already judged this session
+2026-12-05 17:00:02,KXBTC15M-26DEC051215-15,NO,hard_low,43259.31,897,43242.94,1.38,34.9,skip: not the last 15 minutes of the hour
+2026-12-05 17:00:37,KXBTC15M-26DEC051215-15,YES,hard_high,43355.19,862,43370.77,2.12,1.2,skip: not the last 15 minutes of the hour
+2026-12-05 17:01:17,KXBTC15M-26DEC051215-15,YES,prev15_high,43397.08,822,43407.06,1.26,3.3,skip: not the last 15 minutes of the hour
+2026-12-05 17:01:17,KXBTC15M-26DEC051215-15,YES,prev60_high,43397.08,822,43407.06,1.26,3.3,skip: not the last 15 minutes of the hour
+2026-12-05 17:15:01,KXBTC15M-26DEC051230-30,YES,hard_high,43043.22,898,43049.71,-0.13,27.2,skip: not the last 15 minutes of the hour
+2026-12-05 17:15:50,KXBTC15M-26DEC051230-30,NO,hard_low,42996.26,849,42933.1,2.63,12.4,skip: not the last 15 minutes of the hour
+2026-12-05 17:15:50,KXBTC15M-26DEC051230-30,NO,prev15_low,42995.57,849,42933.1,2.63,12.4,skip: not the last 15 minutes of the hour
+2026-12-05 17:15:50,KXBTC15M-26DEC051230-30,NO,round1000_low,43000.0,849,42933.1,2.63,12.4,skip: not the last 15 minutes of the hour
+2026-12-05 17:15:50,KXBTC15M-26DEC051230-30,NO,round500_low,43000.0,849,42933.1,2.63,12.4,skip: not the last 15 minutes of the hour
+2026-12-05 17:21:33,KXBTC15M-26DEC051230-30,YES,prev15_high,43437.55,506,43502.63,4.07,0.6,skip: not the last 15 minutes of the hour
+2026-12-05 17:21:33,KXBTC15M-26DEC051230-30,YES,prev60_high,43437.55,506,43502.63,4.07,0.6,skip: not the last 15 minutes of the hour
+2026-12-05 17:21:34,KXBTC15M-26DEC051230-30,YES,round500_high,43500.0,505,43526.71,4.37,0.6,skip: not the last 15 minutes of the hour
+2026-12-05 17:22:26,KXBTC15M-26DEC051230-30,YES,prev4h_high,43847.89,453,43891.8,4.01,1.5,skip: not the last 15 minutes of the hour
+2026-12-05 17:22:29,KXBTC15M-26DEC051230-30,YES,round1000_high,44000.0,450,44051.41,5.9,3.9,skip: not the last 15 minutes of the hour
+2026-12-05 17:30:01,KXBTC15M-26DEC051245-45,NO,hard_low,44319.68,898,44309.1,0.15,28.0,skip: not the last 15 minutes of the hour
+2026-12-05 17:38:19,KXBTC15M-26DEC051245-45,YES,hard_high,44362.75,400,44374.69,2.26,0.9,skip: not the last 15 minutes of the hour
+2026-12-05 17:39:22,KXBTC15M-26DEC051245-45,YES,round500_high,44500.0,337,44528.08,2.66,1.0,skip: not the last 15 minutes of the hour
+2026-12-05 17:43:33,KXBTC15M-26DEC051245-45,YES,prev15_high,44744.37,86,44758.22,0.98,2.5,skip: not the last 15 minutes of the hour
+2026-12-05 17:43:33,KXBTC15M-26DEC051245-45,YES,prev60_high,44744.37,86,44758.22,0.98,2.5,skip: not the last 15 minutes of the hour
+2026-12-05 17:43:33,KXBTC15M-26DEC051245-45,YES,prev4h_high,44744.37,86,44758.22,0.98,2.5,skip: not the last 15 minutes of the hour
+2026-12-05 17:45:17,KXBTC15M-26DEC051300-00,NO,hard_low,44660.76,882,44643.93,0.55,1.7,skip: outside 60-150 s window
+2026-12-05 17:45:45,KXBTC15M-26DEC051300-00,YES,hard_high,44705.99,854,44721.96,1.27,5.5,skip: outside 60-150 s window
+2026-12-05 17:47:07,KXBTC15M-26DEC051300-00,YES,prev15_high,44867.24,772,44881.87,0.15,11.3,skip: outside 60-150 s window
+2026-12-05 17:47:07,KXBTC15M-26DEC051300-00,YES,prev60_high,44867.24,772,44881.87,0.15,11.3,skip: outside 60-150 s window
+2026-12-05 17:47:07,KXBTC15M-26DEC051300-00,YES,prev4h_high,44867.24,772,44881.87,0.15,11.3,skip: outside 60-150 s window
+2026-12-05 17:50:58,KXBTC15M-26DEC051300-00,NO,round500_low,44500.0,541,44490.28,0.58,14.1,skip: outside 60-150 s window
