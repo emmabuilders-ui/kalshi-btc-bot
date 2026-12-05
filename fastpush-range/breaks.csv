@@ -11580,3 +11580,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-05 08:47:40,KXBTC15M-26DEC050400-00,NO,hard_low,45120.04,739,45107.87,0.66,12.4,skip: outside 60-150 s window
 2026-12-05 08:50:52,KXBTC15M-26DEC050400-00,NO,round1000_low,45000.0,547,44986.93,3.36,7.6,skip: outside 60-150 s window
 2026-12-05 08:50:52,KXBTC15M-26DEC050400-00,NO,round500_low,45000.0,547,44986.93,3.36,7.6,skip: outside 60-150 s window
+2026-12-05 09:00:55,KXBTC15M-26DEC050415-15,NO,hard_low,45080.36,844,45070.79,1.11,9.2,skip: not the last 15 minutes of the hour
+2026-12-05 09:05:58,KXBTC15M-26DEC050415-15,NO,round1000_low,45000.0,541,44992.6,1.37,5.3,skip: not the last 15 minutes of the hour
+2026-12-05 09:05:58,KXBTC15M-26DEC050415-15,NO,round500_low,45000.0,541,44992.6,1.37,5.3,skip: not the last 15 minutes of the hour
+2026-12-05 09:06:02,KXBTC15M-26DEC050415-15,NO,prev15_low,44986.93,537,44975.83,1.52,1.3,skip: not the last 15 minutes of the hour
+2026-12-05 09:15:47,KXBTC15M-26DEC050430-30,NO,hard_low,44921.45,852,44914.07,1.58,5.4,skip: not the last 15 minutes of the hour
+2026-12-05 09:15:47,KXBTC15M-26DEC050430-30,NO,prev15_low,44932.17,852,44914.07,1.58,5.4,skip: not the last 15 minutes of the hour
+2026-12-05 09:16:45,KXBTC15M-26DEC050430-30,NO,prev60_low,44754.5,794,44729.91,2.17,2.3,skip: not the last 15 minutes of the hour
+2026-12-05 09:20:46,KXBTC15M-26DEC050430-30,NO,round500_low,44500.0,553,44464.79,6.57,13.4,skip: not the last 15 minutes of the hour
+2026-12-05 09:30:09,KXBTC15M-26DEC050445-45,NO,hard_low,44492.64,890,44483.98,1.01,22.7,skip: not the last 15 minutes of the hour
+2026-12-05 09:38:16,KXBTC15M-26DEC050445-45,YES,hard_high,44533.46,403,44539.14,1.69,5.5,skip: not the last 15 minutes of the hour
+2026-12-05 09:45:10,KXBTC15M-26DEC050500-00,NO,hard_low,44452.76,889,44440.11,1.14,27.9,skip: outside 60-150 s window
+2026-12-05 09:50:04,KXBTC15M-26DEC050500-00,YES,hard_high,44492.04,595,44499.97,1.67,7.9,skip: outside 60-150 s window
+2026-12-05 09:50:05,KXBTC15M-26DEC050500-00,YES,round500_high,44500.0,594,44513.1,1.89,6.9,skip: outside 60-150 s window
