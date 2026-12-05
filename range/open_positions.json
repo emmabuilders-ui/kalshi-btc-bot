@@ -1,14 +1,1 @@
-[
- {
-  "time_utc": "2026-12-05 18:42:00",
-  "ticker": "KXBTC-26DEC0514-B43450",
-  "side": "NO",
-  "mins_left": 18,
-  "contracts": 20,
-  "avg_price": 0.89,
-  "fee": 0.14,
-  "cost": 17.94,
-  "model": 0.9209,
-  "close_ts": 1796497200
- }
-]
+[]
