@@ -10,6 +10,16 @@
    "ask_at_post": 0.86,
    "taker_avg": 0.86,
    "taker_n": 20
+  },
+  {
+   "ticker": "KXBTC15M-26DEC060445-45",
+   "side": "YES",
+   "close_ts": 1796550300,
+   "time_utc": "2026-12-06 09:35:00",
+   "bid": 0.71,
+   "ask_at_post": 0.72,
+   "taker_avg": 0.72,
+   "taker_n": 20
   }
  ]
 }
