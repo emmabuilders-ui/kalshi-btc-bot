@@ -1,1 +1,19 @@
-[]
+[
+ {
+  "time_utc": "2026-12-06 04:56:00",
+  "ticker": "KXBTC15M-26DEC060000-00",
+  "side": "NO",
+  "level": "0.99 vol units from the strike",
+  "secs_left": 240,
+  "model_prob": 0.1619,
+  "gap_pts": 8.1,
+  "contracts": 20,
+  "avg_price": 0.076,
+  "fee": 0.1,
+  "cost": 1.62,
+  "close_ts": 1796533200,
+  "result": "",
+  "won": "",
+  "pnl": ""
+ }
+]
