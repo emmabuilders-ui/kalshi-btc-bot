@@ -1,16 +1,16 @@
 [
  {
-  "time_utc": "2026-12-07 22:42:00",
+  "time_utc": "2026-12-07 23:47:00",
   "account": 4,
-  "ticker": "KXBTC-26DEC0718-B47650",
+  "ticker": "KXBTC-26DEC0719-B47850",
   "side": "NO",
-  "mins_left": 18,
-  "contracts": 4,
+  "mins_left": 13,
+  "contracts": 1,
   "wanted": 4,
-  "avg_price": 0.91,
-  "fee": 0.03,
-  "cost": 3.67,
-  "model": 0.9417,
-  "close_ts": 1796684400
+  "avg_price": 0.95,
+  "fee": 0.01,
+  "cost": 0.96,
+  "model": 0.9756,
+  "close_ts": 1796688000
  }
 ]
