@@ -1,15 +1,4 @@
 {
  "orders": [],
- "missed": [
-  {
-   "ticker": "KXBTC15M-26DEC080945-45",
-   "side": "NO",
-   "close_ts": 1796741100,
-   "time_utc": "2026-12-08 14:38:00",
-   "bid": 0.77,
-   "ask_at_post": 0.78,
-   "taker_avg": 0.78,
-   "taker_n": 20
-  }
- ]
+ "missed": []
 }
