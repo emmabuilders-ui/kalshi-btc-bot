@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-09T09:41:37+00:00",
+ "updated_utc": "2026-12-09T10:41:37+00:00",
  "settled": {
   "YES": {
-   "trades": 145,
-   "wins": 109,
-   "pnl_dollars": -66.51
+   "trades": 146,
+   "wins": 110,
+   "pnl_dollars": -61.0
   }
  },
  "open_positions": 0,
