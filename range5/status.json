@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-09T03:21:00+00:00",
+ "updated_utc": "2026-12-09T04:21:00+00:00",
  "scale": 0.333,
- "total_pnl_dollars": 16.38,
+ "total_pnl_dollars": 16.79,
  "accounts": {
   "1 YES 90-99c rebuilt +2c": {
    "size": 27,
@@ -26,9 +26,9 @@
   },
   "4 NO 90-99c rebuilt +2c": {
    "size": 4,
-   "trades": 578,
-   "wins": 535,
-   "pnl_dollars": -3.94,
+   "trades": 579,
+   "wins": 536,
+   "pnl_dollars": -3.53,
    "open": 0
   },
   "5 YES 90-99c rebuilt +2c doubling": {
