@@ -10624,3 +10624,8 @@ time_utc,ticker,secs_left,brti,strike,locked_avg,prints_known,settle_mean,sigma_
 2026-12-09 06:14:20,KXBTC15M-26DEC090115-15,40,47550.84,47537.25,47539.47,21,47546.86,6.618e-05,89.94,0.916,0.917,0.083,0.084,-2.29,1.12,,,lock-in at 40 s,1,no trade (favoured side has no 5-point edge),,
 2026-12-09 06:14:30,KXBTC15M-26DEC090115-15,30,47548.18,47537.25,47542.39,31,47545.19,6.608e-05,94.94,0.974,0.976,0.024,0.026,-2.82,2.28,,,lock-in at 30 s,0,no trade (favoured side has no 5-point edge),,
 2026-12-09 06:14:40,KXBTC15M-26DEC090115-15,20,,47537.25,,,,,,,,,,,,,,lock-in at 20 s,7,skip: check is 7s late (limit 4s),,
+2026-12-09 06:29:10,KXBTC15M-26DEC090130-30,50,47602.94,47544.41,47602.47,11,47602.85,7.509e-05,100.0,0.998,0.999,0.001,0.002,0.09,-0.21,,,lock-in at 50 s,1,no trade (favoured side has no 5-point edge),,
+2026-12-09 06:29:20,KXBTC15M-26DEC090130-30,40,,47544.41,,,,,,,,,,,,,,lock-in at 40 s,6,skip: check is 6s late (limit 4s),,
+2026-12-09 06:29:30,KXBTC15M-26DEC090130-30,30,47605.0,47544.41,47602.03,31,47603.47,7.492e-05,100.0,0.999,,,0.001,,-0.11,,,lock-in at 30 s,1,no trade (favoured side has no 5-point edge),,
+2026-12-09 06:29:40,KXBTC15M-26DEC090130-30,20,47605.67,47544.41,47603.72,41,47604.34,7.512e-05,100.0,0.999,,,0.001,,-0.11,,,lock-in at 20 s,1,no trade (favoured side has no 5-point edge),,
+2026-12-09 06:29:50,KXBTC15M-26DEC090130-30,10,,47544.41,,,,,,,,,,,,,,lock-in at 10 s,5,skip: check is 5s late (limit 4s),,
