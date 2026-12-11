@@ -13971,3 +13971,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-11 04:39:16,KXBTC15M-26DEC102345-45,NO,day_open_low,46880.77,343,46874.83,1.45,3.1,skip: not the last 15 minutes of the hour
 2026-12-11 04:42:13,KXBTC15M-26DEC102345-45,NO,prev15_low,46855.2,166,46823.77,3.1,5.2,skip: not the last 15 minutes of the hour
 2026-12-11 04:47:22,KXBTC15M-26DEC110000-00,NO,hard_low,46706.29,757,46698.62,2.09,4.9,skip: outside 60-150 s window
+2026-12-11 05:00:35,KXBTC15M-26DEC110015-15,YES,hard_high,46706.29,864,46711.5,1.53,13.9,skip: not the last 15 minutes of the hour
+2026-12-11 05:07:20,KXBTC15M-26DEC110015-15,YES,prev15_high,46803.36,459,46808.87,1.8,8.4,skip: not the last 15 minutes of the hour
+2026-12-11 05:15:46,KXBTC15M-26DEC110030-30,NO,hard_low,46643.96,853,46638.18,2.02,8.0,skip: not the last 15 minutes of the hour
+2026-12-11 05:15:46,KXBTC15M-26DEC110030-30,NO,prevday_low,46648.31,853,46638.18,2.02,8.0,skip: not the last 15 minutes of the hour
+2026-12-11 05:15:49,KXBTC15M-26DEC110030-30,NO,prev15_low,46639.6,850,46633.27,1.4,5.0,skip: not the last 15 minutes of the hour
+2026-12-11 05:15:49,KXBTC15M-26DEC110030-30,NO,prev60_low,46639.6,850,46633.27,1.4,5.0,skip: not the last 15 minutes of the hour
+2026-12-11 05:18:04,KXBTC15M-26DEC110030-30,YES,hard_high,46695.98,715,46701.15,1.59,13.9,skip: not the last 15 minutes of the hour
+2026-12-11 05:30:02,KXBTC15M-26DEC110045-45,NO,prevday_low,46648.31,897,46639.47,2.7,36.4,skip: not the last 15 minutes of the hour
+2026-12-11 05:31:31,KXBTC15M-26DEC110045-45,NO,hard_low,46632.79,808,46623.74,1.64,2.0,skip: not the last 15 minutes of the hour
+2026-12-11 05:39:49,KXBTC15M-26DEC110045-45,NO,prev15_low,46621.13,310,46579.27,4.96,13.2,skip: not the last 15 minutes of the hour
+2026-12-11 05:39:49,KXBTC15M-26DEC110045-45,NO,prev60_low,46621.13,310,46579.27,4.96,13.2,skip: not the last 15 minutes of the hour
+2026-12-11 05:46:50,KXBTC15M-26DEC110100-00,YES,hard_high,46630.24,789,46652.96,1.58,12.3,skip: outside 60-150 s window
+2026-12-11 05:47:00,KXBTC15M-26DEC110100-00,YES,prevday_high,46648.31,779,46655.24,1.7,8.9,skip: outside 60-150 s window
