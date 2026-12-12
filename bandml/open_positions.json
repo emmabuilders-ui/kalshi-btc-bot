@@ -1,1 +1,15 @@
-[]
+[
+ {
+  "time_utc": "2026-12-12 20:41:00",
+  "ticker": "KXBTC-26DEC1216-B47750",
+  "side": "YES",
+  "mins_left": 19,
+  "contracts": 10,
+  "avg_price": 0.49,
+  "fee": 0.18,
+  "cost": 5.08,
+  "model": 0.5796,
+  "gap_pts": 7.21,
+  "close_ts": 1797109200
+ }
+]
