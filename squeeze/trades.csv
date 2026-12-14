@@ -108,3 +108,4 @@ time_utc,ticker,side,level,secs_left,lag_s,contracts,avg_price,fee,cost,result,w
 2026-12-13 21:46:10,KXBTC15M-26DEC131700-00,NO,5-min squeeze,830,11,20,0.84,0.19,16.99,no,1,3.01
 2026-12-14 04:16:11,KXBTC15M-26DEC132330-30,NO,60-min squeeze,829,12,20,0.63,0.33,12.93,no,1,7.07
 2026-12-14 11:06:05,KXBTC15M-26DEC140615-15,YES,5-min squeeze,535,6,20,0.79,0.24,16.04,no,0,-16.04
+2026-12-14 13:18:00,KXBTC15M-26DEC140830-30,NO,15-min squeeze,720,1,20,0.82,0.21,16.61,yes,0,-16.61
