@@ -16312,3 +16312,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-17 21:38:38,KXBTC15M-26DEC171645-45,NO,hard_low,45876.63,381,45870.65,1.19,5.1,skip: not the last 15 minutes of the hour
 2026-12-17 21:38:49,KXBTC15M-26DEC171645-45,NO,prev15_low,45875.04,370,45867.08,0.6,0.7,skip: not the last 15 minutes of the hour
 2026-12-17 21:38:49,KXBTC15M-26DEC171645-45,NO,prev60_low,45875.04,370,45867.08,0.6,0.7,skip: not the last 15 minutes of the hour
+2026-12-17 21:45:40,KXBTC15M-26DEC171700-00,YES,hard_high,45876.63,859,45888.79,1.5,13.5,skip: outside 60-150 s window
+2026-12-17 22:01:28,KXBTC15M-26DEC171715-15,NO,hard_low,45876.63,811,45871.07,1.22,2.1,skip: not the last 15 minutes of the hour
+2026-12-17 22:04:49,KXBTC15M-26DEC171715-15,NO,prev15_low,45858.85,610,45851.31,1.11,1.9,skip: not the last 15 minutes of the hour
+2026-12-17 22:06:42,KXBTC15M-26DEC171715-15,NO,prev60_low,45783.95,497,45778.68,4.91,9.3,skip: not the last 15 minutes of the hour
+2026-12-17 22:08:11,KXBTC15M-26DEC171715-15,NO,prev4h_low,45754.86,408,45742.64,3.56,0.6,skip: not the last 15 minutes of the hour
+2026-12-17 22:15:05,KXBTC15M-26DEC171730-30,YES,hard_high,45789.05,894,45794.23,1.24,7.8,skip: not the last 15 minutes of the hour
+2026-12-17 22:19:56,KXBTC15M-26DEC171730-30,NO,hard_low,45746.53,603,45736.02,2.71,3.0,skip: not the last 15 minutes of the hour
+2026-12-17 22:20:47,KXBTC15M-26DEC171730-30,NO,prev15_low,45720.57,552,45700.82,2.24,1.2,skip: not the last 15 minutes of the hour
+2026-12-17 22:20:47,KXBTC15M-26DEC171730-30,NO,prev60_low,45720.57,552,45700.82,2.24,1.2,skip: not the last 15 minutes of the hour
+2026-12-17 22:20:47,KXBTC15M-26DEC171730-30,NO,prev4h_low,45720.57,552,45700.82,2.24,1.2,skip: not the last 15 minutes of the hour
+2026-12-17 22:31:21,KXBTC15M-26DEC171745-45,NO,hard_low,45523.79,818,45515.65,3.9,4.4,skip: not the last 15 minutes of the hour
+2026-12-17 22:33:01,KXBTC15M-26DEC171745-45,YES,hard_high,45611.37,718,45616.92,0.32,6.1,skip: not the last 15 minutes of the hour
