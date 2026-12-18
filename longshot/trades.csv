@@ -398,3 +398,6 @@ time_utc,ticker,side,level,secs_left,model_prob,gap_pts,contracts,avg_price,fee,
 2026-12-18 11:43:00,KXBTC15M-26DEC180645-45,YES,1.03 vol units from the strike,120,0.1525,10.87,20,0.041,0.06,0.88,no,0,-0.88
 2026-12-18 16:39:00,KXBTC15M-26DEC181145-45,YES,0.78 vol units from the strike,360,0.2185,10.17,20,0.11,0.14,2.34,yes,1,17.66
 2026-12-18 16:55:00,KXBTC15M-26DEC181200-00,YES,1.10 vol units from the strike,300,0.1364,10.22,20,0.032,0.05,0.69,no,0,-0.69
+2026-12-18 19:59:00,KXBTC15M-26DEC181500-00,NO,1.05 vol units from the strike,60,0.1477,8.16,20,0.062,0.09,1.33,yes,0,-1.33
+2026-12-18 20:11:00,KXBTC15M-26DEC181515-15,YES,0.82 vol units from the strike,240,0.2075,14.36,20,0.06,0.08,1.28,no,0,-1.28
+2026-12-18 20:29:00,KXBTC15M-26DEC181530-30,NO,0.66 vol units from the strike,60,0.2553,9.63,20,0.15,0.18,3.18,yes,0,-3.18
