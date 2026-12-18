@@ -16344,3 +16344,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-17 23:30:09,KXBTC15M-26DEC171845-45,NO,hard_low,45154.04,890,45147.03,1.88,7.5,skip: not the last 15 minutes of the hour
 2026-12-17 23:32:10,KXBTC15M-26DEC171845-45,NO,round1000_low,45000.0,769,44992.7,3.79,1.6,skip: not the last 15 minutes of the hour
 2026-12-17 23:32:10,KXBTC15M-26DEC171845-45,NO,round500_low,45000.0,769,44992.7,3.79,1.6,skip: not the last 15 minutes of the hour
+2026-12-17 23:46:01,KXBTC15M-26DEC171900-00,NO,hard_low,44689.78,838,44680.18,4.3,2.5,skip: outside 60-150 s window
+2026-12-17 23:53:38,KXBTC15M-26DEC171900-00,YES,hard_high,44789.55,381,44798.13,1.38,6.9,skip: outside 60-150 s window
+2026-12-18 00:01:00,KXBTC15M-26DEC171915-15,YES,hard_high,44829.9,839,44837.15,2.29,12.6,skip: not the last 15 minutes of the hour
+2026-12-18 00:01:50,KXBTC15M-26DEC171915-15,YES,prev15_high,44846.43,789,44857.31,0.9,0.8,skip: not the last 15 minutes of the hour
+2026-12-18 00:02:43,KXBTC15M-26DEC171915-15,YES,round1000_high,45000.0,736,45007.18,4.33,0.8,skip: not the last 15 minutes of the hour
+2026-12-18 00:02:43,KXBTC15M-26DEC171915-15,YES,round500_high,45000.0,736,45007.18,4.33,0.8,skip: not the last 15 minutes of the hour
+2026-12-18 00:16:15,KXBTC15M-26DEC171930-30,YES,prev15_high,45272.3,824,45284.46,1.65,6.6,skip: not the last 15 minutes of the hour
+2026-12-18 00:16:15,KXBTC15M-26DEC171930-30,YES,today_high,45272.3,824,45284.46,1.65,6.6,skip: not the last 15 minutes of the hour
+2026-12-18 00:16:34,KXBTC15M-26DEC171930-30,YES,hard_high,45299.57,805,45327.69,1.89,1.4,skip: not the last 15 minutes of the hour
+2026-12-18 00:23:27,KXBTC15M-26DEC171930-30,NO,hard_low,45214.16,392,45205.44,3.97,13.6,skip: not the last 15 minutes of the hour
+2026-12-18 00:30:44,KXBTC15M-26DEC171945-45,YES,hard_high,45292.89,855,45300.82,1.11,2.8,skip: not the last 15 minutes of the hour
+2026-12-18 00:36:14,KXBTC15M-26DEC171945-45,NO,hard_low,45245.91,525,45240.06,0.62,1.4,skip: not the last 15 minutes of the hour
