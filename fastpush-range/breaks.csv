@@ -16941,3 +16941,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-19 18:25:09,KXBTC15M-26DEC191330-30,YES,hard_high,46732.86,290,46738.76,1.47,4.2,skip: not the last 15 minutes of the hour
 2026-12-19 18:31:12,KXBTC15M-26DEC191345-45,YES,hard_high,46709.17,827,46715.78,0.59,3.7,skip: not the last 15 minutes of the hour
 2026-12-19 18:34:42,KXBTC15M-26DEC191345-45,YES,prev15_high,46745.66,617,46756.86,1.85,9.6,skip: not the last 15 minutes of the hour
+2026-12-19 18:45:13,KXBTC15M-26DEC191400-00,YES,hard_high,46805.33,886,46966.03,8.78,13.7,skip: outside 60-150 s window
+2026-12-19 18:45:13,KXBTC15M-26DEC191400-00,YES,prev15_high,46796.04,886,46966.03,8.78,13.7,skip: outside 60-150 s window
+2026-12-19 18:45:13,KXBTC15M-26DEC191400-00,YES,prev60_high,46881.76,886,46966.03,8.78,13.7,skip: outside 60-150 s window
+2026-12-19 19:00:17,KXBTC15M-26DEC191415-15,YES,hard_high,46850.19,882,46860.24,1.61,39.2,skip: not the last 15 minutes of the hour
+2026-12-19 19:18:29,KXBTC15M-26DEC191430-30,YES,prev15_high,46927.73,690,46933.34,1.72,1.3,skip: not the last 15 minutes of the hour
+2026-12-19 19:18:32,KXBTC15M-26DEC191430-30,YES,hard_high,46942.0,687,46948.92,2.55,11.3,skip: not the last 15 minutes of the hour
+2026-12-19 19:20:32,KXBTC15M-26DEC191430-30,YES,prev60_high,46966.14,567,46982.43,1.87,1.6,skip: not the last 15 minutes of the hour
+2026-12-19 19:20:39,KXBTC15M-26DEC191430-30,YES,round1000_high,47000.0,560,47036.18,4.42,0.6,skip: not the last 15 minutes of the hour
+2026-12-19 19:20:39,KXBTC15M-26DEC191430-30,YES,round500_high,47000.0,560,47036.18,4.42,0.6,skip: not the last 15 minutes of the hour
+2026-12-19 19:39:44,KXBTC15M-26DEC191445-45,YES,prev15_high,47036.59,315,47043.18,1.81,1.1,skip: not the last 15 minutes of the hour
+2026-12-19 19:39:44,KXBTC15M-26DEC191445-45,YES,prev60_high,47036.59,315,47043.18,1.81,1.1,skip: not the last 15 minutes of the hour
+2026-12-19 19:39:50,KXBTC15M-26DEC191445-45,YES,hard_high,47040.45,309,47063.94,3.04,0.6,skip: not the last 15 minutes of the hour
