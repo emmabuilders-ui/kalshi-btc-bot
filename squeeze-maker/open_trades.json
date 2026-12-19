@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "time_utc": "2026-12-19 15:34:02",
+  "ticker": "KXBTC15M-26DEC191045-45",
+  "side": "YES",
+  "level": "15-min squeeze",
+  "secs_left": 658,
+  "lag_s": 3,
+  "contracts": 20,
+  "avg_price": 0.64,
+  "fee": 0.09,
+  "cost": 12.89,
+  "ask_at_post": 0.65,
+  "taker_avg": 0.65,
+  "taker_fee_saved": 0.24,
+  "close_ts": 1797695100,
+  "result": "",
+  "won": "",
+  "pnl": ""
+ }
+]
