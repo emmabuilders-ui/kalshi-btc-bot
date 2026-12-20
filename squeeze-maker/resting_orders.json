@@ -1,23 +1,5 @@
 {
- "orders": [
-  {
-   "ticker": "KXBTC15M-26DEC201745-45",
-   "side": "no",
-   "close_ts": 1797806700,
-   "posted_iso": "2026-12-20T22:32:00",
-   "posted_ts": 1797805920,
-   "bid": 0.82,
-   "queue_ahead": 9979.3,
-   "contracts": 20,
-   "filled": 0,
-   "ask": 0.83,
-   "taker_avg": 0.83,
-   "taker_n": 20,
-   "level": "60-min squeeze",
-   "signal_t": 1797805919,
-   "first_fill_logged": false
-  }
- ],
+ "orders": [],
  "missed": [
   {
    "ticker": "KXBTC15M-26DEC191915-15",
@@ -27,6 +9,16 @@
    "bid": 0.61,
    "ask_at_post": 0.62,
    "taker_avg": 0.62,
+   "taker_n": 20
+  },
+  {
+   "ticker": "KXBTC15M-26DEC201745-45",
+   "side": "NO",
+   "close_ts": 1797806700,
+   "time_utc": "2026-12-20 22:32:00",
+   "bid": 0.82,
+   "ask_at_post": 0.83,
+   "taker_avg": 0.83,
    "taker_n": 20
   }
  ]
