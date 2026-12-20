@@ -1,16 +1,1 @@
-[
- {
-  "time_utc": "2026-12-20 15:30:00",
-  "account": 2,
-  "ticker": "KXBTC-26DEC2011-B46250",
-  "side": "NO",
-  "mins_left": 30,
-  "contracts": 13,
-  "wanted": 13,
-  "avg_price": 0.7708,
-  "fee": 0.17,
-  "cost": 10.19,
-  "model": 0.8916,
-  "close_ts": 1797782400
- }
-]
+[]
