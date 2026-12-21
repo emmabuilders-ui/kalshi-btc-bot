@@ -17635,3 +17635,17 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-21 22:31:38,KXBTC15M-26DEC211745-45,YES,round1000_high,45000.0,801,45007.36,0.78,13.7,skip: not the last 15 minutes of the hour
 2026-12-21 22:31:38,KXBTC15M-26DEC211745-45,YES,round500_high,45000.0,801,45007.36,0.78,13.7,skip: not the last 15 minutes of the hour
 2026-12-21 22:45:22,KXBTC15M-26DEC211800-00,YES,hard_high,45077.16,877,45087.51,2.14,0.5,skip: outside 60-150 s window
+2026-12-21 23:00:25,KXBTC15M-26DEC211815-15,NO,prev15_low,45042.38,874,45033.5,2.96,19.2,skip: not the last 15 minutes of the hour
+2026-12-21 23:00:36,KXBTC15M-26DEC211815-15,NO,hard_low,45031.79,863,45024.24,2.46,8.2,skip: not the last 15 minutes of the hour
+2026-12-21 23:00:52,KXBTC15M-26DEC211815-15,NO,round1000_low,45000.0,847,44993.43,2.93,2.4,skip: not the last 15 minutes of the hour
+2026-12-21 23:00:52,KXBTC15M-26DEC211815-15,NO,round500_low,45000.0,847,44993.43,2.93,2.4,skip: not the last 15 minutes of the hour
+2026-12-21 23:15:54,KXBTC15M-26DEC211830-30,YES,hard_high,44990.97,845,44997.62,0.72,1.8,skip: not the last 15 minutes of the hour
+2026-12-21 23:16:02,KXBTC15M-26DEC211830-30,YES,round1000_high,45000.0,837,45010.74,1.76,9.6,skip: not the last 15 minutes of the hour
+2026-12-21 23:16:02,KXBTC15M-26DEC211830-30,YES,round500_high,45000.0,837,45010.74,1.76,9.6,skip: not the last 15 minutes of the hour
+2026-12-21 23:26:06,KXBTC15M-26DEC211830-30,NO,hard_low,44942.95,233,44933.6,,13.5,skip: not the last 15 minutes of the hour
+2026-12-21 23:26:16,KXBTC15M-26DEC211830-30,NO,prev15_low,44938.47,223,44930.2,1.31,3.9,skip: not the last 15 minutes of the hour
+2026-12-21 23:26:54,KXBTC15M-26DEC211830-30,NO,prev60_low,44917.15,185,44910.04,1.58,1.4,skip: not the last 15 minutes of the hour
+2026-12-21 23:30:13,KXBTC15M-26DEC211845-45,NO,hard_low,44853.0,886,44846.79,2.38,1.7,skip: not the last 15 minutes of the hour
+2026-12-21 23:30:52,KXBTC15M-26DEC211845-45,NO,pivot_R2S2_low,44826.98,847,44821.01,0.81,1.0,skip: not the last 15 minutes of the hour
+2026-12-21 23:34:25,KXBTC15M-26DEC211845-45,YES,hard_high,44904.29,634,44916.64,8.46,0.5,skip: not the last 15 minutes of the hour
+2026-12-21 23:45:31,KXBTC15M-26DEC211900-00,YES,prev15_high,44954.99,868,44960.11,0.93,3.7,skip: outside 60-150 s window
