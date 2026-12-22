@@ -1,7 +1,7 @@
 {
- "updated_utc": "2026-12-22T19:32:52+00:00",
+ "updated_utc": "2026-12-22T20:32:52+00:00",
  "scale": 0.333,
- "total_pnl_dollars": 14.44,
+ "total_pnl_dollars": 15.62,
  "accounts": {
   "1 YES 90-99c rebuilt +2c": {
    "size": 27,
@@ -12,9 +12,9 @@
   },
   "2 NO current bot rule": {
    "size": 13,
-   "trades": 397,
-   "wins": 364,
-   "pnl_dollars": -23.81,
+   "trades": 398,
+   "wins": 365,
+   "pnl_dollars": -22.96,
    "open": 0
   },
   "3 YES 75-89c rebuilt >= ask": {
@@ -26,9 +26,9 @@
   },
   "4 NO 90-99c rebuilt +2c": {
    "size": 4,
-   "trades": 784,
-   "wins": 731,
-   "pnl_dollars": 20.58,
+   "trades": 785,
+   "wins": 732,
+   "pnl_dollars": 20.91,
    "open": 0
   },
   "5 YES 90-99c rebuilt +2c doubling": {
