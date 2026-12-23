@@ -18361,3 +18361,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-23 21:31:19,KXBTC15M-26DEC231645-45,YES,hard_high,46933.75,820,46939.53,1.16,3.4,skip: not the last 15 minutes of the hour
 2026-12-23 21:35:20,KXBTC15M-26DEC231645-45,YES,prev15_high,46937.01,579,46943.35,0.96,9.2,skip: not the last 15 minutes of the hour
 2026-12-23 21:45:11,KXBTC15M-26DEC231700-00,YES,hard_high,46885.86,888,46891.14,1.64,1.4,skip: outside 60-150 s window
+2026-12-23 22:00:36,KXBTC15M-26DEC231715-15,YES,hard_high,46933.75,863,46939.18,1.87,8.6,skip: not the last 15 minutes of the hour
+2026-12-23 22:01:14,KXBTC15M-26DEC231715-15,YES,prev15_high,46951.6,825,46957.67,1.12,4.8,skip: not the last 15 minutes of the hour
+2026-12-23 22:01:27,KXBTC15M-26DEC231715-15,YES,round1000_high,47000.0,812,47012.03,4.04,21.4,skip: not the last 15 minutes of the hour
+2026-12-23 22:01:27,KXBTC15M-26DEC231715-15,YES,round500_high,47000.0,812,47012.03,4.04,21.4,skip: not the last 15 minutes of the hour
+2026-12-23 22:04:41,KXBTC15M-26DEC231715-15,YES,prev60_high,47146.54,618,47153.0,1.25,2.5,skip: not the last 15 minutes of the hour
+2026-12-23 22:15:04,KXBTC15M-26DEC231730-30,YES,hard_high,47190.58,895,47195.67,0.1,13.4,skip: not the last 15 minutes of the hour
+2026-12-23 22:15:19,KXBTC15M-26DEC231730-30,YES,prev15_high,47209.72,880,47218.1,1.28,21.4,skip: not the last 15 minutes of the hour
+2026-12-23 22:15:19,KXBTC15M-26DEC231730-30,YES,prev60_high,47209.72,880,47218.1,1.28,21.4,skip: not the last 15 minutes of the hour
+2026-12-23 22:21:41,KXBTC15M-26DEC231730-30,NO,hard_low,47143.41,498,47077.03,8.26,12.7,skip: not the last 15 minutes of the hour
+2026-12-23 22:30:47,KXBTC15M-26DEC231745-45,NO,hard_low,47131.67,852,47124.57,1.67,4.5,skip: not the last 15 minutes of the hour
+2026-12-23 22:40:52,KXBTC15M-26DEC231745-45,NO,prev15_low,47030.95,247,47024.09,1.32,1.0,skip: not the last 15 minutes of the hour
+2026-12-23 22:46:02,KXBTC15M-26DEC231800-00,NO,hard_low,47010.22,837,47005.04,1.36,13.6,skip: outside 60-150 s window
+2026-12-23 22:46:02,KXBTC15M-26DEC231800-00,NO,prev15_low,47010.41,837,47005.04,1.36,13.6,skip: outside 60-150 s window
