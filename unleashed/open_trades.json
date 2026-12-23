@@ -1,20 +1,20 @@
 [
  {
-  "time_utc": "2026-12-23 14:34:00",
-  "ticker": "KXBTC15M-26DEC230945-45",
+  "time_utc": "2026-12-23 15:31:00",
+  "ticker": "KXBTC15M-26DEC231045-45",
   "side": "YES",
   "level": "gap only",
-  "secs_left": 660,
-  "model_prob": 0.2165,
-  "gap_pts": 9.96,
+  "secs_left": 840,
+  "model_prob": 0.6287,
+  "gap_pts": 3.16,
   "contracts": 20,
-  "avg_price": 0.11,
-  "fee": 0.14,
-  "cost": 2.34,
-  "close_ts": 1798037100,
+  "avg_price": 0.58,
+  "fee": 0.35,
+  "cost": 11.95,
+  "close_ts": 1798040700,
   "result": "",
   "won": "",
   "pnl": "",
-  "pred_return_pct": 85.24
+  "pred_return_pct": 5.3
  }
 ]
