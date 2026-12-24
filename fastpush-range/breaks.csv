@@ -18678,3 +18678,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-24 20:18:58,KXBTC15M-26DEC241530-30,YES,hard_high,48267.12,661,48289.81,1.49,24.5,skip: not the last 15 minutes of the hour
 2026-12-24 20:38:57,KXBTC15M-26DEC241545-45,YES,hard_high,48373.05,362,48392.64,1.85,1.9,skip: not the last 15 minutes of the hour
 2026-12-24 20:46:01,KXBTC15M-26DEC241600-00,NO,hard_low,48373.05,838,48366.03,0.54,5.3,skip: outside 60-150 s window
+2026-12-24 20:54:05,KXBTC15M-26DEC241600-00,YES,hard_high,48411.1,354,48421.18,1.35,0.5,skip: outside 60-150 s window
+2026-12-24 20:54:05,KXBTC15M-26DEC241600-00,YES,prev15_high,48415.23,354,48421.18,1.35,0.5,skip: outside 60-150 s window
+2026-12-24 20:54:39,KXBTC15M-26DEC241600-00,YES,prev60_high,48421.59,320,48432.65,1.57,7.3,skip: outside 60-150 s window
+2026-12-24 20:55:43,KXBTC15M-26DEC241600-00,YES,round500_high,48500.0,256,48507.15,3.98,6.2,skip: outside 60-150 s window
+2026-12-24 21:04:58,KXBTC15M-26DEC241615-15,NO,hard_low,48504.74,601,48499.34,0.88,10.8,skip: not the last 15 minutes of the hour
+2026-12-24 21:05:00,KXBTC15M-26DEC241615-15,NO,round500_low,48500.0,599,48492.3,1.24,8.8,skip: not the last 15 minutes of the hour
+2026-12-24 21:15:39,KXBTC15M-26DEC241630-30,NO,round500_low,48500.0,860,48488.84,1.47,0.7,skip: not the last 15 minutes of the hour
+2026-12-24 21:17:41,KXBTC15M-26DEC241630-30,NO,hard_low,48463.43,738,48457.8,0.59,2.0,skip: not the last 15 minutes of the hour
+2026-12-24 21:30:36,KXBTC15M-26DEC241645-45,NO,hard_low,48463.43,863,48452.34,0.61,2.4,skip: not the last 15 minutes of the hour
+2026-12-24 21:40:47,KXBTC15M-26DEC241645-45,NO,prev15_low,48399.86,252,48391.16,0.75,1.0,skip: not the last 15 minutes of the hour
+2026-12-24 21:45:29,KXBTC15M-26DEC241700-00,YES,hard_high,48463.43,870,48468.84,0.77,1.3,skip: outside 60-150 s window
+2026-12-24 21:45:36,KXBTC15M-26DEC241700-00,YES,prev15_high,48478.68,863,48484.87,1.7,0.7,skip: outside 60-150 s window
+2026-12-24 21:46:00,KXBTC15M-26DEC241700-00,YES,round500_high,48500.0,839,48511.12,1.38,6.8,skip: outside 60-150 s window
