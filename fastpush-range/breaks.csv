@@ -18497,3 +18497,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-24 05:31:09,KXBTC15M-26DEC240045-45,YES,round500_high,47500.0,830,47515.53,8.96,0.6,skip: not the last 15 minutes of the hour
 2026-12-24 05:39:19,KXBTC15M-26DEC240045-45,NO,hard_low,47367.38,340,47357.39,1.77,4.0,skip: not the last 15 minutes of the hour
 2026-12-24 05:45:11,KXBTC15M-26DEC240100-00,NO,round500_low,47500.0,888,47491.15,1.62,0.5,skip: outside 60-150 s window
+2026-12-24 05:51:10,KXBTC15M-26DEC240100-00,YES,prev15_high,47552.72,529,47570.01,3.06,2.4,skip: outside 60-150 s window
+2026-12-24 05:51:10,KXBTC15M-26DEC240100-00,YES,prev60_high,47552.72,529,47570.01,3.06,2.4,skip: outside 60-150 s window
+2026-12-24 05:51:10,KXBTC15M-26DEC240100-00,YES,prev4h_high,47552.72,529,47570.01,3.06,2.4,skip: outside 60-150 s window
+2026-12-24 05:51:10,KXBTC15M-26DEC240100-00,YES,today_high,47552.72,529,47570.01,3.06,2.4,skip: outside 60-150 s window
+2026-12-24 06:10:43,KXBTC15M-26DEC240115-15,YES,hard_high,47723.84,256,47735.44,1.15,2.0,skip: not the last 15 minutes of the hour
+2026-12-24 06:16:11,KXBTC15M-26DEC240130-30,YES,prev15_high,47803.07,828,47819.93,2.23,6.3,skip: not the last 15 minutes of the hour
+2026-12-24 06:17:16,KXBTC15M-26DEC240130-30,YES,hard_high,47823.68,763,47844.93,2.07,13.1,skip: not the last 15 minutes of the hour
+2026-12-24 06:17:16,KXBTC15M-26DEC240130-30,YES,prev60_high,47839.01,763,47844.93,2.07,13.1,skip: not the last 15 minutes of the hour
+2026-12-24 06:17:16,KXBTC15M-26DEC240130-30,YES,prev4h_high,47839.01,763,47844.93,2.07,13.1,skip: not the last 15 minutes of the hour
+2026-12-24 06:17:16,KXBTC15M-26DEC240130-30,YES,today_high,47839.01,763,47844.93,2.07,13.1,skip: not the last 15 minutes of the hour
+2026-12-24 06:37:28,KXBTC15M-26DEC240145-45,NO,prev15_low,47751.36,451,47738.7,1.29,5.6,skip: not the last 15 minutes of the hour
+2026-12-24 06:46:08,KXBTC15M-26DEC240200-00,NO,hard_low,47724.83,831,47718.45,0.95,7.3,skip: outside 60-150 s window
+2026-12-24 06:46:17,KXBTC15M-26DEC240200-00,NO,prev15_low,47720.54,822,47712.75,0.99,1.4,skip: outside 60-150 s window
