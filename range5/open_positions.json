@@ -1,1 +1,30 @@
-[]
+[
+ {
+  "time_utc": "2026-12-24 14:30:00",
+  "account": 4,
+  "ticker": "KXBTC-26DEC2410-B48650",
+  "side": "NO",
+  "mins_left": 30,
+  "contracts": 4,
+  "wanted": 4,
+  "avg_price": 0.93,
+  "fee": 0.02,
+  "cost": 3.74,
+  "model": 0.9547,
+  "close_ts": 1798124400
+ },
+ {
+  "time_utc": "2026-12-24 14:31:00",
+  "account": 2,
+  "ticker": "KXBTC-26DEC2410-B48650",
+  "side": "NO",
+  "mins_left": 29,
+  "contracts": 13,
+  "wanted": 13,
+  "avg_price": 0.95,
+  "fee": 0.05,
+  "cost": 12.4,
+  "model": 0.9796,
+  "close_ts": 1798124400
+ }
+]
