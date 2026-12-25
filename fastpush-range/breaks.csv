@@ -18960,3 +18960,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-25 16:30:10,KXBTC15M-26DEC251145-45,YES,hard_high,49425.82,889,49433.03,1.9,6.4,skip: not the last 15 minutes of the hour
 2026-12-25 16:35:03,KXBTC15M-26DEC251145-45,NO,hard_low,49382.95,596,49377.48,1.06,6.1,skip: not the last 15 minutes of the hour
 2026-12-25 16:35:26,KXBTC15M-26DEC251145-45,NO,prev15_low,49338.09,573,49332.94,1.17,11.1,skip: not the last 15 minutes of the hour
+2026-12-25 16:48:26,KXBTC15M-26DEC251200-00,NO,prev15_low,49324.8,693,49318.71,0.45,14.5,skip: outside 60-150 s window
+2026-12-25 16:48:44,KXBTC15M-26DEC251200-00,YES,hard_high,49382.95,675,49390.72,2.58,0.9,skip: outside 60-150 s window
+2026-12-25 16:57:46,KXBTC15M-26DEC251200-00,YES,prev15_high,49462.2,133,49489.98,2.14,6.5,skip: late by 6s
+2026-12-25 16:57:46,KXBTC15M-26DEC251200-00,YES,prev60_high,49463.86,133,49489.98,2.14,6.5,skip: YES already judged this session
+2026-12-25 16:58:04,KXBTC15M-26DEC251200-00,YES,round500_high,49500.0,115,49506.13,1.74,7.4,skip: YES already judged this session
+2026-12-25 17:12:38,KXBTC15M-26DEC251215-15,NO,hard_low,49463.8,141,49457.79,0.84,0.3,skip: not the last 15 minutes of the hour
+2026-12-25 17:15:24,KXBTC15M-26DEC251230-30,NO,prev15_low,49445.2,875,49436.81,1.89,11.4,skip: not the last 15 minutes of the hour
+2026-12-25 17:16:02,KXBTC15M-26DEC251230-30,NO,hard_low,49425.82,837,49410.07,2.74,0.9,skip: not the last 15 minutes of the hour
+2026-12-25 17:21:26,KXBTC15M-26DEC251230-30,YES,round500_high,49500.0,513,49510.07,1.64,11.8,skip: not the last 15 minutes of the hour
+2026-12-25 17:21:34,KXBTC15M-26DEC251230-30,YES,hard_high,49505.91,505,49511.57,1.51,3.8,skip: not the last 15 minutes of the hour
+2026-12-25 17:30:30,KXBTC15M-26DEC251245-45,NO,hard_low,49382.95,869,49372.16,2.47,3.5,skip: not the last 15 minutes of the hour
+2026-12-25 17:33:27,KXBTC15M-26DEC251245-45,NO,prev15_low,49316.82,692,49311.76,1.66,4.1,skip: not the last 15 minutes of the hour
+2026-12-25 17:33:31,KXBTC15M-26DEC251245-45,NO,prev60_low,49310.71,688,49305.2,1.47,0.4,skip: not the last 15 minutes of the hour
