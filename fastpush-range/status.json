@@ -1,10 +1,10 @@
 {
- "updated_utc": "2026-12-26T06:20:43+00:00",
+ "updated_utc": "2026-12-26T07:20:41+00:00",
  "settled_trades": 9,
  "wins": 4,
  "pnl_dollars": -38.42,
- "proxy_bias": 0.0,
- "session": "KXBTC15M-26DEC260130-30",
- "max_mem_mb": 76,
+ "proxy_bias": -0.46,
+ "session": "KXBTC15M-26DEC260230-30",
+ "max_mem_mb": 95,
  "note": ""
 }
