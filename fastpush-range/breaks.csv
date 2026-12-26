@@ -19295,3 +19295,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-26 16:58:58,KXBTC15M-26DEC261200-00,YES,prev15_high,49321.08,61,49326.38,0.88,5.8,skip: push 0.88 < 2.0
 2026-12-26 17:00:50,KXBTC15M-26DEC261215-15,YES,prev15_high,49326.38,849,49332.0,1.58,3.3,skip: not the last 15 minutes of the hour
 2026-12-26 17:00:56,KXBTC15M-26DEC261215-15,YES,hard_high,49351.61,843,49362.45,4.73,3.9,skip: not the last 15 minutes of the hour
+2026-12-26 17:35:23,KXBTC15M-26DEC261245-45,NO,prev15_low,49353.42,576,49347.67,1.8,0.3,skip: not the last 15 minutes of the hour
+2026-12-26 17:35:25,KXBTC15M-26DEC261245-45,NO,hard_low,49351.61,574,49346.18,1.85,1.2,skip: not the last 15 minutes of the hour
+2026-12-26 17:47:04,KXBTC15M-26DEC261300-00,YES,prev15_high,49401.58,775,49407.24,2.89,11.6,skip: outside 60-150 s window
+2026-12-26 17:47:04,KXBTC15M-26DEC261300-00,YES,prev60_high,49401.58,775,49407.24,2.89,11.6,skip: outside 60-150 s window
+2026-12-26 17:47:08,KXBTC15M-26DEC261300-00,YES,hard_high,49402.34,771,49407.89,3.56,7.6,skip: outside 60-150 s window
+2026-12-26 17:49:42,KXBTC15M-26DEC261300-00,NO,hard_low,49351.61,617,49344.51,1.96,5.0,skip: outside 60-150 s window
+2026-12-26 17:50:08,KXBTC15M-26DEC261300-00,NO,prev15_low,49333.03,591,49320.45,,12.7,skip: outside 60-150 s window
+2026-12-26 18:04:14,KXBTC15M-26DEC261315-15,YES,hard_high,49402.59,645,49422.37,5.18,0.4,skip: not the last 15 minutes of the hour
+2026-12-26 18:04:14,KXBTC15M-26DEC261315-15,YES,prev15_high,49407.89,645,49422.37,5.18,0.4,skip: not the last 15 minutes of the hour
+2026-12-26 18:04:14,KXBTC15M-26DEC261315-15,YES,prev60_high,49407.89,645,49422.37,5.18,0.4,skip: not the last 15 minutes of the hour
+2026-12-26 18:05:24,KXBTC15M-26DEC261315-15,YES,prev4h_high,49499.05,575,49512.81,7.39,0.4,skip: not the last 15 minutes of the hour
+2026-12-26 18:05:24,KXBTC15M-26DEC261315-15,YES,round500_high,49500.0,575,49512.81,7.39,0.4,skip: not the last 15 minutes of the hour
+2026-12-26 18:20:25,KXBTC15M-26DEC261330-30,YES,hard_high,49578.33,574,49592.05,1.92,12.3,skip: not the last 15 minutes of the hour
