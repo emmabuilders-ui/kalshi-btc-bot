@@ -19673,3 +19673,31 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-28 01:15:10,KXBTC15M-26DEC272030-30,NO,prev15_low,49136.69,889,49131.22,0.83,11.9,skip: not the last 15 minutes of the hour
 2026-12-28 01:15:27,KXBTC15M-26DEC272030-30,YES,hard_high,49160.97,872,49169.24,1.4,5.7,skip: not the last 15 minutes of the hour
 2026-12-28 01:18:23,KXBTC15M-26DEC272030-30,NO,hard_low,49119.37,696,49110.54,2.01,11.7,skip: not the last 15 minutes of the hour
+2026-12-28 01:25:28,KXBTC15M-26DEC272030-30,NO,prev60_low,49023.74,271,49015.12,1.44,1.0,skip: not the last 15 minutes of the hour
+2026-12-28 01:25:43,KXBTC15M-26DEC272030-30,NO,round1000_low,49000.0,256,48993.95,1.27,0.8,skip: not the last 15 minutes of the hour
+2026-12-28 01:25:43,KXBTC15M-26DEC272030-30,NO,round500_low,49000.0,256,48993.95,1.27,0.8,skip: not the last 15 minutes of the hour
+2026-12-28 01:25:44,KXBTC15M-26DEC272030-30,NO,today_low,48997.96,255,48990.21,1.38,0.8,skip: not the last 15 minutes of the hour
+2026-12-28 01:30:07,KXBTC15M-26DEC272045-45,YES,round1000_high,49000.0,892,49007.3,0.73,11.2,skip: not the last 15 minutes of the hour
+2026-12-28 01:30:07,KXBTC15M-26DEC272045-45,YES,round500_high,49000.0,892,49007.3,0.73,11.2,skip: not the last 15 minutes of the hour
+2026-12-28 01:30:08,KXBTC15M-26DEC272045-45,YES,hard_high,49005.25,891,49010.83,0.58,10.2,skip: not the last 15 minutes of the hour
+2026-12-28 01:33:51,KXBTC15M-26DEC272045-45,NO,hard_low,48919.27,668,48862.41,5.43,13.1,skip: not the last 15 minutes of the hour
+2026-12-28 01:33:51,KXBTC15M-26DEC272045-45,NO,prev15_low,48924.9,668,48862.41,5.43,13.1,skip: not the last 15 minutes of the hour
+2026-12-28 01:33:51,KXBTC15M-26DEC272045-45,NO,prev60_low,48924.9,668,48862.41,5.43,13.1,skip: not the last 15 minutes of the hour
+2026-12-28 01:33:51,KXBTC15M-26DEC272045-45,NO,prev4h_low,48913.64,668,48862.41,5.43,13.1,skip: not the last 15 minutes of the hour
+2026-12-28 01:33:51,KXBTC15M-26DEC272045-45,NO,prevday_low,48913.64,668,48862.41,5.43,13.1,skip: not the last 15 minutes of the hour
+2026-12-28 01:33:51,KXBTC15M-26DEC272045-45,NO,today_low,48924.9,668,48862.41,5.43,13.1,skip: not the last 15 minutes of the hour
+2026-12-28 01:45:07,KXBTC15M-26DEC272100-00,YES,hard_high,48923.43,892,48932.2,1.11,0.5,skip: outside 60-150 s window
+2026-12-28 01:48:29,KXBTC15M-26DEC272100-00,NO,prev15_low,48792.64,690,48784.03,2.21,5.2,skip: outside 60-150 s window
+2026-12-28 01:48:29,KXBTC15M-26DEC272100-00,NO,prev60_low,48792.64,690,48784.03,2.21,5.2,skip: outside 60-150 s window
+2026-12-28 01:48:29,KXBTC15M-26DEC272100-00,NO,prev4h_low,48792.64,690,48784.03,2.21,5.2,skip: outside 60-150 s window
+2026-12-28 01:48:29,KXBTC15M-26DEC272100-00,NO,today_low,48792.64,690,48784.03,2.21,5.2,skip: outside 60-150 s window
+2026-12-28 02:04:13,KXBTC15M-26DEC272115-15,NO,hard_low,48730.68,646,48721.82,3.53,0.7,skip: not the last 15 minutes of the hour
+2026-12-28 02:05:37,KXBTC15M-26DEC272115-15,NO,prev15_low,48713.39,562,48703.32,2.43,0.4,skip: not the last 15 minutes of the hour
+2026-12-28 02:05:37,KXBTC15M-26DEC272115-15,NO,prev60_low,48713.39,562,48703.32,2.43,0.4,skip: not the last 15 minutes of the hour
+2026-12-28 02:05:37,KXBTC15M-26DEC272115-15,NO,prev4h_low,48713.39,562,48703.32,2.43,0.4,skip: not the last 15 minutes of the hour
+2026-12-28 02:05:37,KXBTC15M-26DEC272115-15,NO,today_low,48713.39,562,48703.32,2.43,0.4,skip: not the last 15 minutes of the hour
+2026-12-28 02:08:35,KXBTC15M-26DEC272115-15,NO,pivot_R1S1_low,48675.13,384,48650.15,2.79,13.5,skip: not the last 15 minutes of the hour
+2026-12-28 02:18:48,KXBTC15M-26DEC272130-30,NO,prev15_low,48627.01,671,48621.32,0.44,11.8,skip: not the last 15 minutes of the hour
+2026-12-28 02:18:48,KXBTC15M-26DEC272130-30,NO,prev60_low,48627.01,671,48621.32,0.44,11.8,skip: not the last 15 minutes of the hour
+2026-12-28 02:18:48,KXBTC15M-26DEC272130-30,NO,prev4h_low,48627.01,671,48621.32,0.44,11.8,skip: not the last 15 minutes of the hour
+2026-12-28 02:18:48,KXBTC15M-26DEC272130-30,NO,today_low,48627.01,671,48621.32,0.44,11.8,skip: not the last 15 minutes of the hour
