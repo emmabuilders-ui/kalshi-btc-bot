@@ -197,3 +197,18 @@ standard error is roughly 35c/sqrt(n). Expect about 8 to 11 trades a day.
 - Report the edge at the logged fills and again with each fill 1c worse, by side, by 10c price bucket and by minutes left.
 - No change to the 5-point gap, the 0.10% deviation, the 14-to-4 minute window, the sides or the model during the test.
 - No new scans of Mar-Oct to rescue the bot. Live trading stays locked off.
+
+## Outcomes at the 2026-12-28 review (Michael's call, thread "Review paper bot results")
+
+Paper fills only, 5 PM daily-market fills excluded, edge = win % minus average price after the fee.
+
+| Bot | Trades | Win % vs price | Edge | Outcome |
+|---|---|---|---|---|
+| Correction ML NO (`kalshi-corr-gap`) | 355 | 77.7 vs 76.2c | +0.25c | under +1.0c at 300: **retired** (service removed in setup.sh) |
+| Longshot (`kalshi-longshot`) | 554 | 9.7 vs 8.7c | +0.46c | under +1.0c at 300: **retired** |
+| Direct pocket ML (`kalshi-pocket`) | 1,973 | 71.7 vs 72.1c | -1.8c | **retired** |
+| Correction Unleashed ML (`kalshi-unleashed`) | 3,566 | 46.5 vs 48.1c | -3.0c | **retired** (expected to fail; built as a check) |
+| Direct ML NO (`kalshi-model-gap`) | 480 | 85.4 vs 82.2c | +2.19c (t 1.4) | passed the 300 check; runs on to the 800 check |
+| Band ML (`kalshi-bandml`) | 328 | 38.1 vs 34.2c | +2.43c (t 1.0) | passed the 300 check; runs on to the 800 check |
+
+The retired bots' log folders and `paper-logs-*` branches are kept so the dashboard still shows their history.

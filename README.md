@@ -80,6 +80,9 @@ python -m kalshi_btc_bot paper-lockin --out runs/lockin --contracts 20
 
 ### Correction Unleashed ML paper trader
 
+**Retired 2026-12-28** (paper: 3,566 trades, 46.5% won at 48.1c, -3.0c per contract after fees). The service is removed by
+`deploy/setup.sh`; the code and the `paper-logs-unleashed` branch stay for the record.
+
 `paper-unleashed` runs the Correction ML model of `paper-corr-gap` without its limits: at each minute mark from 14 down to
 1 minute left it buys YES or NO at any ask from 1c to 99c when (model chance minus ask minus fee) / (ask plus fee) is at
 least 5%; first qualifying minute per contract, 20 contracts, held to settlement. Paper only. Logs: `signals.csv` (every
@@ -91,6 +94,9 @@ python -m kalshi_btc_bot paper-unleashed --out runs/unleashed --contracts 20
 ```
 
 ### Direct pocket ML paper trader
+
+**Retired 2026-12-28** (paper: 1,973 trades, 71.7% won at 72.1c, -1.8c per contract after fees). Service removed; code and
+`paper-logs-pocket` branch kept.
 
 `paper-pocket` runs the Direct ML model (BRTI inputs only) on both sides, any ask from 1c to 99c, at the minute marks from
 14 down to 4 minutes left. A side is a look when the model's chance beats its ask by at least 5 points (before the fee) and
