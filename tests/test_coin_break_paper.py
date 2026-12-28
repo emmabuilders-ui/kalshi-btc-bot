@@ -126,3 +126,30 @@ def test_prices_and_sessions_are_logged_for_the_coin_page(tmp_path, monkeypatch)
     d = coin_data(tmp_path / "ETH", "ETH", now=CLOSE)
     assert len(d["prices"]) == len({p[0] for p in d["prices"]}) and d["prices"][-1][0] == CLOSE - 1
     assert d["sessions"][0]["strike"] == K and d["perf"]["trades"] == 0
+
+
+def test_open_market_picks_the_live_15_minute_market_and_skips_the_daily_one():
+    """Regression: PR #41 (2026-11-14) added the daily/weekly-market filter with a constant that was never imported,
+    so every market lookup raised NameError, was logged as 'market lookup failed' and the bot found no session for
+    44 days. Keep this test running the real open_market."""
+    now = 1_800_000_000
+
+    def iso(ts):
+        return cb.datetime.fromtimestamp(ts, cb.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
+
+    class Client(cb.CoinClient):
+        def __init__(self):
+            self.series, self.index_id = "KXETH15M", "ETHUSD_RTI"
+
+        def get(self, path, **params):
+            assert path == "/markets" and params["series_ticker"] == "KXETH15M"
+            return {"markets": [
+                {"ticker": "KXETH15M-LIVE", "floor_strike": 2500.0, "open_time": iso(now - 600), "close_time": iso(now + 300)},
+                {"ticker": "KXETH15M-NEXT", "floor_strike": 2510.0, "open_time": iso(now + 300), "close_time": iso(now + 1200)},
+                {"ticker": "KXETH-DAILY", "floor_strike": 2400.0, "open_time": iso(now - 80_000), "close_time": iso(now + 200)},
+                {"ticker": "KXETH15M-NOSTRIKE", "floor_strike": None, "open_time": iso(now - 600), "close_time": iso(now + 290)},
+            ]}
+
+    m = Client().open_market(now)
+    assert m["ticker"] == "KXETH15M-LIVE" and m["strike"] == 2500.0
+    assert m["close_ts"] == now + 300

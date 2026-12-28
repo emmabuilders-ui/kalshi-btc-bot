@@ -46,7 +46,7 @@ from pathlib import Path
 
 import numpy as np
 
-from .late_breakdown import KalshiClient, _iso, kalshi_fee
+from .late_breakdown import MAX_15M_LIFE, KalshiClient, _iso, kalshi_fee
 from .logpush import git_push_logs
 from .range_paper import CONTRACTS, fill
 from .settlement import settle_prob, side_prob, sigma_1s, taker_fee

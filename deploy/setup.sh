@@ -13,13 +13,13 @@
 #   kalshi-squeeze      Bollinger band break while a squeeze is on, 15-minute markets, takes the ask (logs: paper-logs-squeeze branch)
 #   kalshi-squeeze-maker  same signal, resting limit bid 1c under the ask (logs: paper-logs-squeeze-maker branch)
 #   kalshi-model-gap    Direct ML model gap >= 3 pts, NO side 70-99c, 6-14 min left, cushion or breakout (logs: paper-logs-model-gap branch)
-#   kalshi-corr-gap     Correction ML model gap >= 3 pts, NO side 70-99c, 6-14 min left, no other condition (logs: paper-logs-corr-gap branch)
-#   kalshi-longshot     longshot sides at 15c or less when the normal fair value beats the ask by 8 pts, 1-14 min left (logs: paper-logs-longshot branch)
+#   kalshi-corr-gap     RETIRED 2026-12-28 (+0.25c at 355 trades): Correction ML model gap NO bot; logs kept on paper-logs-corr-gap
+#   kalshi-longshot     RETIRED 2026-12-28 (+0.46c at 554 trades): longshot fair-value bot; logs kept on paper-logs-longshot
 #   kalshi-bandml       hourly range band YES, ML model gap >= 5 pts, 7-24 min left, BRTI inside the band, 10 contracts (logs: paper-logs-bandml branch)
 #   kalshi-fivepm       the range bot's YES rule on Kalshi's 5 PM ET daily/weekly BTC range market only, last 30 min, 20 contracts (logs: paper-logs-fivepm branch)
 #   kalshi-coinbreak    break-with-gate on the ETH, SOL and XRP 15-minute markets, 60-150 s left, 20 contracts each (logs: paper-logs-coinbreak branch)
-#   kalshi-unleashed    Correction Unleashed ML: YES or NO, any price, 14-1 min left, model-predicted return >= 5% after fee (logs: paper-logs-unleashed branch)
-#   kalshi-pocket       Direct pocket ML: YES or NO, model 5 pts over the ask and BRTI 0.10% past the strike, 14-4 min left (logs: paper-logs-pocket branch)
+#   kalshi-unleashed    RETIRED 2026-12-28 (-3.0c at 3,566 trades): Correction Unleashed ML; logs kept on paper-logs-unleashed
+#   kalshi-pocket       RETIRED 2026-12-28 (-1.8c at 1,973 trades): Direct pocket ML; logs kept on paper-logs-pocket
 #   kalshi-lockin       last-minute lock-in on the 15-minute BTC markets: 10-50 s left, settlement-aware chance beats the ask by 5 pts (logs: paper-logs-lockin branch)
 #   kalshi-dash   live chart of all of them at http://<server-ip>:8080/<secret>/  (kbot chart prints the link)
 # No orders are ever sent. Run as root:  bash setup.sh
@@ -466,6 +466,11 @@ if [ ! -d "$FP5_LOGS/.git" ]; then
 else
   git -C "$FP5_LOGS" remote set-url origin "$URL"
 fi
+git -C "$FP5_LOGS" config user.name "kalshi paper bot"
+git -C "$FP5_LOGS" config user.email "kbot@localhost"
+git -C "$FP5_LOGS" config push.default current
+chown -R "$USER_" "$FP5_LOGS"
+sudo -u "$USER_" git -C "$FP5_LOGS" push -q -u origin "$FP5_BRANCH"
 git -C "$BM_LOGS" config user.name "kalshi paper bot"
 git -C "$BM_LOGS" config user.email "kbot@localhost"
 git -C "$BM_LOGS" config push.default current
@@ -783,42 +788,6 @@ RestartSec=30
 WantedBy=multi-user.target
 EOF
 
-cat > /etc/systemd/system/kalshi-corr-gap.service <<EOF
-[Unit]
-Description=Kalshi correction-gap (Correction ML) 15-minute market PAPER trader (no real orders)
-After=network-online.target
-Wants=network-online.target
-
-[Service]
-User=$USER_
-EnvironmentFile=$CONF/env
-WorkingDirectory=$CG_LOGS
-ExecStart=$APP/.venv/bin/python -m kalshi_btc_bot paper-corr-gap --out $CG_LOGS/corr-gap --push-logs
-Restart=always
-RestartSec=30
-
-[Install]
-WantedBy=multi-user.target
-EOF
-
-cat > /etc/systemd/system/kalshi-longshot.service <<EOF
-[Unit]
-Description=Kalshi longshot (sides at 15c or less) 15-minute market PAPER trader (no real orders)
-After=network-online.target
-Wants=network-online.target
-
-[Service]
-User=$USER_
-EnvironmentFile=$CONF/env
-WorkingDirectory=$LS_LOGS
-ExecStart=$APP/.venv/bin/python -m kalshi_btc_bot paper-longshot --out $LS_LOGS/longshot --push-logs
-Restart=always
-RestartSec=30
-
-[Install]
-WantedBy=multi-user.target
-EOF
-
 cat > /etc/systemd/system/kalshi-bandml.service <<EOF
 [Unit]
 Description=Kalshi hourly range band YES ML PAPER trader (no real orders)
@@ -890,42 +859,6 @@ RestartSec=30
 WantedBy=multi-user.target
 EOF
 
-cat > /etc/systemd/system/kalshi-unleashed.service <<EOF
-[Unit]
-Description=Kalshi Correction Unleashed ML 15-minute market PAPER trader (no real orders)
-After=network-online.target
-Wants=network-online.target
-
-[Service]
-User=$USER_
-EnvironmentFile=$CONF/env
-WorkingDirectory=$UX_LOGS
-ExecStart=$APP/.venv/bin/python -m kalshi_btc_bot paper-unleashed --out $UX_LOGS/unleashed --push-logs
-Restart=always
-RestartSec=30
-
-[Install]
-WantedBy=multi-user.target
-EOF
-
-cat > /etc/systemd/system/kalshi-pocket.service <<EOF
-[Unit]
-Description=Kalshi Direct pocket ML 15-minute market PAPER trader (no real orders)
-After=network-online.target
-Wants=network-online.target
-
-[Service]
-User=$USER_
-EnvironmentFile=$CONF/env
-WorkingDirectory=$PK_LOGS
-ExecStart=$APP/.venv/bin/python -m kalshi_btc_bot paper-pocket --out $PK_LOGS/pocket --push-logs
-Restart=always
-RestartSec=30
-
-[Install]
-WantedBy=multi-user.target
-EOF
-
 cat > /etc/systemd/system/kalshi-dash.service <<EOF
 [Unit]
 Description=Live chart of the Kalshi PAPER traders (read-only web page)
@@ -942,15 +875,21 @@ RestartSec=30
 [Install]
 WantedBy=multi-user.target
 EOF
+# Retired paper bots (Michael, 2026-12-28, after the Dec 28 review): stopped for good, log folders and branches kept
+# so the dashboard still shows their history. Their rules met the retire bar in docs/paper_test_decision_rule.md.
+for u in kalshi-pocket kalshi-unleashed kalshi-corr-gap kalshi-longshot; do
+  systemctl disable -q --now "$u" 2>/dev/null || true
+  rm -f "/etc/systemd/system/$u.service"
+done
 systemctl daemon-reload
-systemctl enable -q kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash
-systemctl restart kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash
+systemctl enable -q kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash
+systemctl restart kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash
 
 cat > /usr/local/bin/kbot <<'EOF'
 #!/usr/bin/env bash
 # kbot status | log | health | update | stop | start | chart | touch COIN TF BARS [TARGET]
 case "${1:-status}" in
-  status) for u in kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash; do systemctl --no-pager status $u | head -3; done
+  status) for u in kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash; do systemctl --no-pager status $u | head -3; done
           echo "-- 15-min breakdown bot"; cat /opt/kalshi-logs/breakdown/status.json 2>/dev/null
           echo; echo "-- hourly range bot"; cat /opt/kalshi-logs-range/range/status.json 2>/dev/null
           echo; echo "-- fast-push bot"; cat /opt/kalshi-logs-fastpush/fastpush/status.json 2>/dev/null
@@ -964,22 +903,22 @@ case "${1:-status}" in
           echo; echo "-- squeeze bot"; cat /opt/kalshi-logs-squeeze/squeeze/status.json 2>/dev/null
           echo; echo "-- squeeze maker bot"; cat /opt/kalshi-logs-squeeze-maker/squeeze-maker/status.json 2>/dev/null
           echo; echo "-- model gap bot"; cat /opt/kalshi-logs-model-gap/model-gap/status.json 2>/dev/null
-          echo; echo "-- correction gap bot"; cat /opt/kalshi-logs-corr-gap/corr-gap/status.json 2>/dev/null
-          echo; echo "-- longshot bot"; cat /opt/kalshi-logs-longshot/longshot/status.json 2>/dev/null
+          echo; echo "-- correction gap bot (retired 2026-12-28)"; cat /opt/kalshi-logs-corr-gap/corr-gap/status.json 2>/dev/null
+          echo; echo "-- longshot bot (retired 2026-12-28)"; cat /opt/kalshi-logs-longshot/longshot/status.json 2>/dev/null
           echo; echo "-- lock-in bot"; cat /opt/kalshi-logs-lockin/lockin/status.json 2>/dev/null
-          echo; echo "-- Correction Unleashed bot"; cat /opt/kalshi-logs-unleashed/unleashed/status.json 2>/dev/null
-          echo; echo "-- Direct pocket bot"; cat /opt/kalshi-logs-pocket/pocket/status.json 2>/dev/null
+          echo; echo "-- Correction Unleashed bot (retired 2026-12-28)"; cat /opt/kalshi-logs-unleashed/unleashed/status.json 2>/dev/null
+          echo; echo "-- Direct pocket bot (retired 2026-12-28)"; cat /opt/kalshi-logs-pocket/pocket/status.json 2>/dev/null
           echo; echo "-- band ML bot"; cat /opt/kalshi-logs-bandml/bandml/status.json 2>/dev/null
           echo; echo "-- 5 PM range bot"; cat /opt/kalshi-logs-fivepm/fivepm/status.json 2>/dev/null
           for c in ETH SOL XRP; do echo; echo "-- coin break bot $c"; cat /opt/kalshi-logs-coinbreak/coinbreak/$c/status.json 2>/dev/null; done ;;
-  log)    for u in kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash; do journalctl -u $u -n 20 --no-pager; done ;;
+  log)    for u in kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash; do journalctl -u $u -n 20 --no-pager; done ;;
   update) curl -fsSL -H "Authorization: token $(cat /etc/kalshi-bot/github_token)" \
             "https://raw.githubusercontent.com/emmabuilders-ui/kalshi-btc-bot/${BRANCH:-main}/deploy/setup.sh" | bash ;;
-  stop)   systemctl stop kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash ;;
-  start)  systemctl start kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash ;;
+  stop)   systemctl stop kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash ;;
+  start)  systemctl start kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash ;;
   health) echo "-- memory (MB)"; free -m; echo; echo "-- load (1, 5, 15 min) and uptime"; uptime
           echo; echo "-- restarts per service since boot"
-          for u in kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-corr-gap kalshi-longshot kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-unleashed kalshi-pocket kalshi-dash; do printf '%-24s %s\n' "$u" "$(systemctl show -p NRestarts --value $u)"; done
+          for u in kalshi-paper kalshi-range kalshi-fastpush kalshi-range5 kalshi-fastpush-range kalshi-favorite kalshi-trend-broad kalshi-trend-tight kalshi-maker kalshi-quiet kalshi-squeeze kalshi-squeeze-maker kalshi-model-gap kalshi-bandml kalshi-fivepm kalshi-coinbreak kalshi-lockin kalshi-dash; do printf '%-24s %s\n' "$u" "$(systemctl show -p NRestarts --value $u)"; done
           echo; echo "-- processes the kernel killed for lack of memory (last 7 days)"
           journalctl -k --since "-7d" --no-pager 2>/dev/null | grep -i "out of memory\|oom-kill" | tail -10 || true
           echo; echo "-- chart service, last 15 log lines"; journalctl -u kalshi-dash -n 15 --no-pager ;;
@@ -1009,14 +948,10 @@ journalctl -u kalshi-quiet -n 8 --no-pager || true
 journalctl -u kalshi-squeeze -n 8 --no-pager || true
 journalctl -u kalshi-squeeze-maker -n 8 --no-pager || true
 journalctl -u kalshi-model-gap -n 8 --no-pager || true
-journalctl -u kalshi-corr-gap -n 8 --no-pager || true
-journalctl -u kalshi-longshot -n 8 --no-pager || true
 journalctl -u kalshi-bandml -n 8 --no-pager || true
 journalctl -u kalshi-fivepm -n 8 --no-pager || true
 journalctl -u kalshi-coinbreak -n 8 --no-pager || true
 journalctl -u kalshi-lockin -n 8 --no-pager || true
-journalctl -u kalshi-unleashed -n 8 --no-pager || true
-journalctl -u kalshi-pocket -n 8 --no-pager || true
 echo
 echo "Done. All the paper traders and the live chart are running and restart by themselves after a reboot."
 echo "Commands:  kbot status   kbot log   kbot health   kbot update   kbot chart   kbot touch BTC 1h 6 +1%"
