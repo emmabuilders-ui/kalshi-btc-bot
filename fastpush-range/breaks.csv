@@ -19841,3 +19841,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-28 13:21:14,KXBTC15M-26DEC280830-30,YES,prev4h_high,48396.31,525,48595.88,23.31,25.4,skip: not the last 15 minutes of the hour
 2026-12-28 13:21:14,KXBTC15M-26DEC280830-30,YES,round500_high,48500.0,525,48595.88,23.31,25.4,skip: not the last 15 minutes of the hour
 2026-12-28 13:22:12,KXBTC15M-26DEC280830-30,YES,pivot_R1S1_high,48675.13,467,48680.23,6.37,3.0,skip: not the last 15 minutes of the hour
+2026-12-28 13:32:27,KXBTC15M-26DEC280845-45,YES,hard_high,48547.13,752,48556.09,1.35,1.9,skip: not the last 15 minutes of the hour
+2026-12-28 13:33:31,KXBTC15M-26DEC280845-45,YES,pivot_R1S1_high,48675.13,688,48686.56,2.63,3.4,skip: not the last 15 minutes of the hour
+2026-12-28 13:35:51,KXBTC15M-26DEC280845-45,YES,prev15_high,48705.41,548,48711.2,3.7,12.7,skip: not the last 15 minutes of the hour
+2026-12-28 13:35:51,KXBTC15M-26DEC280845-45,YES,prev60_high,48705.41,548,48711.2,3.7,12.7,skip: not the last 15 minutes of the hour
+2026-12-28 13:35:51,KXBTC15M-26DEC280845-45,YES,prev4h_high,48705.41,548,48711.2,3.7,12.7,skip: not the last 15 minutes of the hour
+2026-12-28 13:46:06,KXBTC15M-26DEC280900-00,NO,hard_low,48794.09,833,48786.29,1.3,2.3,skip: outside 60-150 s window
+2026-12-28 13:47:56,KXBTC15M-26DEC280900-00,NO,pivot_R1S1_low,48675.13,723,48643.89,3.02,1.3,skip: outside 60-150 s window
+2026-12-28 14:00:02,KXBTC15M-26DEC280915-15,NO,hard_low,48547.13,897,48536.12,0.91,32.7,skip: not the last 15 minutes of the hour
+2026-12-28 14:11:28,KXBTC15M-26DEC280915-15,YES,hard_high,48599.13,211,48606.43,1.85,0.4,skip: not the last 15 minutes of the hour
+2026-12-28 14:16:01,KXBTC15M-26DEC280930-30,NO,hard_low,48542.97,838,48536.8,1.21,16.9,skip: not the last 15 minutes of the hour
+2026-12-28 14:16:32,KXBTC15M-26DEC280930-30,NO,prev15_low,48522.16,807,48516.81,0.49,1.0,skip: not the last 15 minutes of the hour
+2026-12-28 14:17:56,KXBTC15M-26DEC280930-30,NO,round500_low,48500.0,723,48442.4,2.93,13.0,skip: not the last 15 minutes of the hour
