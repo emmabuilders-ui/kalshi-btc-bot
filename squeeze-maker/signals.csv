@@ -512,3 +512,4 @@ time_utc,ticker,side,level,level_price,secs_left,brti,squeeze_bars,lag_s,ask,ask
 2026-12-28 23:19:13,KXBTC15M-26DEC281830-30,YES,5-min squeeze,,647,,,,0.7,,,BUY YES (limit fill),0.69,,
 2026-12-29 02:02:00,KXBTC15M-26DEC282115-15,NO,5-min squeeze,48840.7,781,48803.61,9,0,0.86,6062.72,"[[0.14, 6062.72], [0.13, 9362.27], [0.12, 5259.13], [0.11, 8030.86], [0.1, 16865.69], [0.099, 11938.0]]",BID NO @ 0.85,0.85,3617.67,0
 2026-12-29 02:02:12,KXBTC15M-26DEC282115-15,NO,5-min squeeze,,768,,,,0.86,,,BUY NO (limit fill),0.85,,
+2026-12-29 03:44:00,KXBTC15M-26DEC282245-45,YES,15-min squeeze,49130.37,61,49142.04,1,0,,,,skip: empty book,,,
