@@ -20341,3 +20341,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-30 01:04:17,KXBTC15M-26DEC292015-15,NO,round500_low,48000.0,642,47994.58,1.16,4.6,skip: not the last 15 minutes of the hour
 2026-12-30 01:16:24,KXBTC15M-26DEC292030-30,YES,day_open_high,48024.86,815,48033.23,2.11,16.5,skip: not the last 15 minutes of the hour
 2026-12-30 01:20:42,KXBTC15M-26DEC292030-30,YES,hard_high,48031.15,557,48038.52,2.51,2.3,skip: not the last 15 minutes of the hour
+2026-12-30 01:29:08,KXBTC15M-26DEC292030-30,YES,prev15_high,48137.5,51,48152.3,,12.5,skip: not the last 15 minutes of the hour
+2026-12-30 01:29:08,KXBTC15M-26DEC292030-30,YES,prev60_high,48146.5,51,48152.3,,12.5,skip: not the last 15 minutes of the hour
+2026-12-30 01:30:29,KXBTC15M-26DEC292045-45,YES,hard_high,48178.33,870,48185.97,2.1,13.6,skip: not the last 15 minutes of the hour
+2026-12-30 01:30:29,KXBTC15M-26DEC292045-45,YES,prev15_high,48177.85,870,48185.97,2.1,13.6,skip: not the last 15 minutes of the hour
+2026-12-30 01:30:29,KXBTC15M-26DEC292045-45,YES,prev60_high,48177.85,870,48185.97,2.1,13.6,skip: not the last 15 minutes of the hour
+2026-12-30 01:30:29,KXBTC15M-26DEC292045-45,YES,today_high,48177.85,870,48185.97,2.1,13.6,skip: not the last 15 minutes of the hour
+2026-12-30 01:40:30,KXBTC15M-26DEC292045-45,YES,prev4h_high,48224.92,269,48249.61,4.75,7.9,skip: not the last 15 minutes of the hour
+2026-12-30 01:45:51,KXBTC15M-26DEC292100-00,NO,hard_low,48220.91,848,48212.11,1.09,0.4,skip: outside 60-150 s window
+2026-12-30 01:47:46,KXBTC15M-26DEC292100-00,NO,prev15_low,48146.17,733,48139.06,3.67,0.8,skip: outside 60-150 s window
+2026-12-30 02:01:45,KXBTC15M-26DEC292115-15,NO,prev15_low,48114.76,794,48107.57,0.41,0.6,skip: not the last 15 minutes of the hour
+2026-12-30 02:15:08,KXBTC15M-26DEC292130-30,YES,hard_high,48178.33,891,48187.99,3.25,4.4,skip: not the last 15 minutes of the hour
+2026-12-30 02:15:08,KXBTC15M-26DEC292130-30,YES,prev15_high,48177.26,891,48187.99,3.25,4.4,skip: not the last 15 minutes of the hour
