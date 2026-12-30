@@ -1,44 +1,44 @@
 {
- "updated_utc": "2026-12-30T20:16:43+00:00",
+ "updated_utc": "2026-12-30T21:16:56+00:00",
  "scale": 0.333,
- "total_pnl_dollars": 44.63,
+ "total_pnl_dollars": 52.83,
  "accounts": {
   "1 YES 90-99c rebuilt +2c": {
    "size": 27,
-   "trades": 59,
-   "wins": 57,
-   "pnl_dollars": 57.65,
+   "trades": 60,
+   "wins": 58,
+   "pnl_dollars": 60.17,
    "open": 0
   },
   "2 NO current bot rule": {
    "size": 13,
-   "trades": 475,
-   "wins": 434,
-   "pnl_dollars": -52.81,
+   "trades": 476,
+   "wins": 435,
+   "pnl_dollars": -51.72,
    "open": 0
   },
   "3 YES 75-89c rebuilt >= ask": {
    "size": 19,
-   "trades": 358,
-   "wins": 284,
-   "pnl_dollars": -82.46,
+   "trades": 359,
+   "wins": 285,
+   "pnl_dollars": -78.7,
    "open": 0
   },
   "4 NO 90-99c rebuilt +2c": {
    "size": 4,
-   "trades": 912,
-   "wins": 847,
-   "pnl_dollars": 10.33,
+   "trades": 913,
+   "wins": 848,
+   "pnl_dollars": 10.7,
    "open": 0
   },
   "5 YES 90-99c rebuilt +2c doubling": {
    "size": "$2.33 doubling, cap $74.67",
-   "trades": 60,
-   "wins": 58,
-   "pnl_dollars": 111.92,
+   "trades": 61,
+   "wins": 59,
+   "pnl_dollars": 112.38,
    "open": 0,
-   "next_stake_dollars": 4.66,
-   "cash": 228.59
+   "next_stake_dollars": 9.32,
+   "cash": 229.05
   }
  },
  "note": ""
