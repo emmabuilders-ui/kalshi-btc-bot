@@ -20314,3 +20314,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2026-12-29 23:16:31,KXBTC15M-26DEC291830-30,YES,hard_high,48131.72,808,48138.84,0.96,15.3,skip: not the last 15 minutes of the hour
 2026-12-29 23:20:29,KXBTC15M-26DEC291830-30,NO,prev15_low,48085.89,570,48080.31,4.08,16.7,skip: not the last 15 minutes of the hour
 2026-12-29 23:21:41,KXBTC15M-26DEC291830-30,NO,hard_low,48079.39,498,48072.04,0.78,11.9,skip: not the last 15 minutes of the hour
+2026-12-29 23:39:58,KXBTC15M-26DEC291845-45,NO,prev15_low,48045.14,301,48038.64,2.28,1.2,skip: not the last 15 minutes of the hour
+2026-12-29 23:40:05,KXBTC15M-26DEC291845-45,NO,hard_low,48031.23,294,48019.28,2.51,0.6,skip: not the last 15 minutes of the hour
+2026-12-30 00:01:29,KXBTC15M-26DEC291915-15,YES,prev15_high,48066.03,810,48072.04,1.29,7.1,skip: not the last 15 minutes of the hour
+2026-12-30 00:02:24,KXBTC15M-26DEC291915-15,YES,hard_high,48079.39,755,48087.97,1.7,1.7,skip: not the last 15 minutes of the hour
+2026-12-30 00:10:07,KXBTC15M-26DEC291915-15,YES,prev60_high,48169.47,292,48176.72,3.32,8.3,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:28,KXBTC15M-26DEC291930-30,NO,hard_low,48031.23,871,48024.52,2.65,1.0,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:35,KXBTC15M-26DEC291930-30,NO,day_open_low,48024.86,864,48019.74,3.21,1.0,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:36,KXBTC15M-26DEC291930-30,NO,prev15_low,48024.56,863,48011.8,2.88,1.1,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:36,KXBTC15M-26DEC291930-30,NO,today_low,48024.56,863,48011.8,2.88,1.1,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:54,KXBTC15M-26DEC291930-30,NO,prev60_low,48003.45,845,47992.99,2.02,4.9,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:54,KXBTC15M-26DEC291930-30,NO,round1000_low,48000.0,845,47992.99,2.02,4.9,skip: not the last 15 minutes of the hour
+2026-12-30 00:15:54,KXBTC15M-26DEC291930-30,NO,round500_low,48000.0,845,47992.99,2.02,4.9,skip: not the last 15 minutes of the hour
