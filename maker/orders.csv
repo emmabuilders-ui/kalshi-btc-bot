@@ -409,3 +409,5 @@ time_utc,event,ticker,bid,improved,queue_ahead,filled,contracts,mins_left,ask_at
 2027-01-01 07:53:00,post,KXBTC-27JAN0103-B49350,0.83,0,303.0,0,20,7,0.84,0.84,
 2027-01-01 07:54:03,fill,KXBTC-27JAN0103-B49350,0.83,0,156.28,20,20,7,0.84,0.84,
 2027-01-01 07:54:03,done,KXBTC-27JAN0103-B49350,0.83,0,156.28,20,20,7,0.84,0.84,fully filled
+2027-01-01 08:50:00,post,KXBTC-27JAN0104-B49350,0.77,0,2.0,0,20,10,0.78,0.78,
+2027-01-01 08:51:00,done,KXBTC-27JAN0104-B49350,0.77,0,2.0,0,20,10,0.78,0.78,cancel: trend-in conditions failed
