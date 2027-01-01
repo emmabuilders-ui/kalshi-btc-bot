@@ -1,20 +1,20 @@
 [
  {
-  "time_utc": "2027-01-01 12:22:00",
-  "ticker": "KXBTC15M-27JAN010730-30",
+  "time_utc": "2027-01-01 13:25:00",
+  "ticker": "KXBTC15M-27JAN010830-30",
   "side": "YES",
   "level": "gap only",
-  "secs_left": 480,
-  "model_prob": 0.1279,
-  "gap_pts": 2.16,
+  "secs_left": 300,
+  "model_prob": 0.5437,
+  "gap_pts": 5.63,
   "contracts": 20,
-  "avg_price": 0.1,
-  "fee": 0.13,
-  "cost": 2.13,
-  "close_ts": 1798806600,
+  "avg_price": 0.47,
+  "fee": 0.35,
+  "cost": 9.75,
+  "close_ts": 1798810200,
   "result": "",
   "won": "",
   "pnl": "",
-  "pred_return_pct": 20.35
+  "pred_return_pct": 11.55
  }
 ]
