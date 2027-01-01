@@ -21130,3 +21130,15 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2027-01-01 13:02:34,KXBTC15M-27JAN010815-15,YES,hard_high,49371.31,745,49385.17,1.47,12.1,skip: not the last 15 minutes of the hour
 2027-01-01 13:05:43,KXBTC15M-27JAN010815-15,YES,prev15_high,49388.36,556,49403.03,1.67,4.6,skip: not the last 15 minutes of the hour
 2027-01-01 13:13:33,KXBTC15M-27JAN010815-15,YES,prev60_high,49473.2,86,49483.65,1.37,10.7,skip: not the last 15 minutes of the hour
+2027-01-01 13:34:00,KXBTC15M-27JAN010845-45,YES,prev15_high,49481.52,659,49486.96,1.08,11.6,skip: not the last 15 minutes of the hour
+2027-01-01 13:34:58,KXBTC15M-27JAN010845-45,YES,prev60_high,49483.65,601,49488.97,1.55,2.8,skip: not the last 15 minutes of the hour
+2027-01-01 13:35:54,KXBTC15M-27JAN010845-45,YES,hard_high,49490.84,545,49495.99,1.56,12.6,skip: not the last 15 minutes of the hour
+2027-01-01 13:37:12,KXBTC15M-27JAN010845-45,YES,round500_high,49500.0,467,49506.64,0.87,9.7,skip: not the last 15 minutes of the hour
+2027-01-01 13:46:04,KXBTC15M-27JAN010900-00,YES,prev15_high,49511.68,835,49518.16,1.88,10.5,skip: outside 60-150 s window
+2027-01-01 13:46:04,KXBTC15M-27JAN010900-00,YES,prev60_high,49511.68,835,49518.16,1.88,10.5,skip: outside 60-150 s window
+2027-01-01 14:00:33,KXBTC15M-27JAN010915-15,YES,hard_high,49490.84,866,49498.33,0.9,7.1,skip: not the last 15 minutes of the hour
+2027-01-01 14:00:35,KXBTC15M-27JAN010915-15,YES,round500_high,49500.0,864,49505.55,1.25,5.1,skip: not the last 15 minutes of the hour
+2027-01-01 14:03:14,KXBTC15M-27JAN010915-15,NO,prev15_low,49458.3,705,49448.27,3.57,2.9,skip: not the last 15 minutes of the hour
+2027-01-01 14:06:04,KXBTC15M-27JAN010915-15,NO,hard_low,49433.65,535,49420.3,1.35,12.2,skip: not the last 15 minutes of the hour
+2027-01-01 14:17:01,KXBTC15M-27JAN010930-30,NO,day_open_low,49319.8,778,49313.16,1.68,0.4,skip: not the last 15 minutes of the hour
+2027-01-01 14:17:02,KXBTC15M-27JAN010930-30,NO,hard_low,49315.53,777,49309.08,2.0,0.5,skip: not the last 15 minutes of the hour
