@@ -21210,3 +21210,16 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2027-01-01 19:20:03,KXBTC15M-27JAN011430-30,YES,round1000_high,49000.0,596,49005.14,2.16,3.2,skip: not the last 15 minutes of the hour
 2027-01-01 19:20:03,KXBTC15M-27JAN011430-30,YES,round500_high,49000.0,596,49005.14,2.16,3.2,skip: not the last 15 minutes of the hour
 2027-01-01 19:20:14,KXBTC15M-27JAN011430-30,YES,hard_high,49002.17,585,49007.19,2.05,10.2,skip: not the last 15 minutes of the hour
+2027-01-01 19:30:43,KXBTC15M-27JAN011445-45,YES,prev60_high,49072.7,856,49080.75,3.57,3.8,skip: not the last 15 minutes of the hour
+2027-01-01 19:31:46,KXBTC15M-27JAN011445-45,YES,hard_high,49077.94,793,49082.94,1.82,3.6,skip: not the last 15 minutes of the hour
+2027-01-01 19:54:33,KXBTC15M-27JAN011500-00,NO,hard_low,49041.22,326,49032.08,2.41,0.8,skip: outside 60-150 s window
+2027-01-01 19:54:33,KXBTC15M-27JAN011500-00,NO,prev15_low,49044.49,326,49032.08,2.41,0.8,skip: outside 60-150 s window
+2027-01-01 20:00:04,KXBTC15M-27JAN011515-15,YES,hard_high,49041.22,895,49047.32,1.17,35.1,skip: not the last 15 minutes of the hour
+2027-01-01 20:14:12,KXBTC15M-27JAN011515-15,NO,prev15_low,49008.06,47,49000.56,2.48,10.9,skip: not the last 15 minutes of the hour
+2027-01-01 20:14:38,KXBTC15M-27JAN011515-15,NO,hard_low,49002.17,21,48994.34,0.73,1.6,skip: not the last 15 minutes of the hour
+2027-01-01 20:14:38,KXBTC15M-27JAN011515-15,NO,round1000_low,49000.0,21,48994.34,0.73,1.6,skip: not the last 15 minutes of the hour
+2027-01-01 20:14:38,KXBTC15M-27JAN011515-15,NO,round500_low,49000.0,21,48994.34,0.73,1.6,skip: not the last 15 minutes of the hour
+2027-01-01 20:15:53,KXBTC15M-27JAN011530-30,NO,prev15_low,48994.34,846,48989.11,0.9,0.9,skip: not the last 15 minutes of the hour
+2027-01-01 20:16:15,KXBTC15M-27JAN011530-30,NO,hard_low,48955.21,824,48948.53,3.75,2.0,skip: not the last 15 minutes of the hour
+2027-01-01 20:16:15,KXBTC15M-27JAN011530-30,NO,prev60_low,48954.28,824,48948.53,3.75,2.0,skip: not the last 15 minutes of the hour
+2027-01-01 20:23:18,KXBTC15M-27JAN011530-30,NO,prev4h_low,48892.61,401,48886.73,1.14,2.4,skip: not the last 15 minutes of the hour
