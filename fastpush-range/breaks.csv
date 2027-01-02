@@ -21381,3 +21381,14 @@ break_utc,session,side,level,level_price,secs_left,brti,push,lag_s,decision
 2027-01-02 07:19:26,KXBTC15M-27JAN020230-30,YES,prev15_high,46939.37,633,46945.49,1.02,3.7,skip: not the last 15 minutes of the hour
 2027-01-02 07:24:47,KXBTC15M-27JAN020230-30,YES,hard_high,46979.37,312,46990.34,1.23,2.4,skip: not the last 15 minutes of the hour
 2027-01-02 07:24:47,KXBTC15M-27JAN020230-30,YES,prev60_high,46982.04,312,46990.34,1.23,2.4,skip: not the last 15 minutes of the hour
+2027-01-02 07:31:37,KXBTC15M-27JAN020245-45,NO,prev15_low,46889.66,802,46877.2,1.92,12.8,skip: not the last 15 minutes of the hour
+2027-01-02 07:31:50,KXBTC15M-27JAN020245-45,NO,hard_low,46878.98,789,46871.72,2.0,0.6,skip: not the last 15 minutes of the hour
+2027-01-02 07:33:57,KXBTC15M-27JAN020245-45,NO,prev60_low,46816.39,662,46806.78,3.93,0.8,skip: not the last 15 minutes of the hour
+2027-01-02 07:49:07,KXBTC15M-27JAN020300-00,NO,hard_low,46754.33,652,46748.82,0.41,1.6,skip: outside 60-150 s window
+2027-01-02 07:50:56,KXBTC15M-27JAN020300-00,NO,prev15_low,46745.88,543,46740.64,1.41,11.4,skip: outside 60-150 s window
+2027-01-02 07:50:56,KXBTC15M-27JAN020300-00,NO,prev60_low,46745.88,543,46740.64,1.41,11.4,skip: outside 60-150 s window
+2027-01-02 07:51:54,KXBTC15M-27JAN020300-00,NO,prev4h_low,46666.28,485,46654.74,4.93,11.0,skip: outside 60-150 s window
+2027-01-02 08:00:30,KXBTC15M-27JAN020315-15,NO,hard_low,46704.37,869,46693.81,1.83,0.4,skip: not the last 15 minutes of the hour
+2027-01-02 08:01:20,KXBTC15M-27JAN020315-15,YES,hard_high,46754.33,819,46765.38,5.14,0.3,skip: not the last 15 minutes of the hour
+2027-01-02 08:03:29,KXBTC15M-27JAN020315-15,YES,prev15_high,46809.2,690,46817.71,2.57,3.1,skip: not the last 15 minutes of the hour
+2027-01-02 08:22:06,KXBTC15M-27JAN020330-30,YES,hard_high,46878.98,473,46884.86,1.36,11.1,skip: not the last 15 minutes of the hour
